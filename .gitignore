@@ -1,0 +1,34 @@
+# Lean / Lake
+.lake/
+lake-packages/
+build/
+*.olean
+*.ilean
+
+# EDA scratch
+*.vcd
+*.fst
+obj_dir/
+baseline/runs/
+bench/harness/out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets and local config (never commit)
+.env
+*.token
+secrets/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private research notes (outreach and personal context): kept locally for agents, never published
+research/notes/
+research/Lean verification audit.md
+research/private/
