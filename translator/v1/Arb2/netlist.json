@@ -1,0 +1,3367 @@
+{
+  "creator": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "modules": {
+    "axis_arb_mux": {
+      "attributes": {
+        "hdlname": "axis_arb_mux",
+        "dynports": "00000000000000000000000000000001",
+        "top": "00000000000000000000000000000001",
+        "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:36.1-310.10"
+      },
+      "parameter_default_values": {
+        "ARB_LSB_HIGH_PRIORITY": "00000000000000000000000000000001",
+        "ARB_TYPE_ROUND_ROBIN": "00000000000000000000000000000001",
+        "CL_S_COUNT": "00000000000000000000000000000001",
+        "DATA_WIDTH": "00000000000000000000000000001000",
+        "DEST_ENABLE": "00000000000000000000000000000000",
+        "DEST_WIDTH": "00000000000000000000000000001000",
+        "ID_ENABLE": "00000000000000000000000000000000",
+        "KEEP_ENABLE": "00000000000000000000000000000000",
+        "KEEP_WIDTH": "00000000000000000000000000000001",
+        "LAST_ENABLE": "00000000000000000000000000000001",
+        "M_ID_WIDTH": "00000000000000000000000000001001",
+        "S_COUNT": "00000000000000000000000000000010",
+        "S_ID_WIDTH": "00000000000000000000000000001000",
+        "S_ID_WIDTH_INT": "00000000000000000000000000001000",
+        "UPDATE_TID": "00000000000000000000000000000000",
+        "USER_ENABLE": "00000000000000000000000000000000",
+        "USER_WIDTH": "00000000000000000000000000000001"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "s_axis_tdata": {
+          "direction": "input",
+          "bits": [ 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 ]
+        },
+        "s_axis_tkeep": {
+          "direction": "input",
+          "bits": [ 20, 21 ]
+        },
+        "s_axis_tvalid": {
+          "direction": "input",
+          "bits": [ 22, 23 ]
+        },
+        "s_axis_tready": {
+          "direction": "output",
+          "bits": [ 24, 25 ]
+        },
+        "s_axis_tlast": {
+          "direction": "input",
+          "bits": [ 26, 27 ]
+        },
+        "s_axis_tid": {
+          "direction": "input",
+          "bits": [ 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43 ]
+        },
+        "s_axis_tdest": {
+          "direction": "input",
+          "bits": [ 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59 ]
+        },
+        "s_axis_tuser": {
+          "direction": "input",
+          "bits": [ 60, 61 ]
+        },
+        "m_axis_tdata": {
+          "direction": "output",
+          "bits": [ 62, 63, 64, 65, 66, 67, 68, 69 ]
+        },
+        "m_axis_tkeep": {
+          "direction": "output",
+          "bits": [ "1" ]
+        },
+        "m_axis_tvalid": {
+          "direction": "output",
+          "bits": [ 70 ]
+        },
+        "m_axis_tready": {
+          "direction": "input",
+          "bits": [ 71 ]
+        },
+        "m_axis_tlast": {
+          "direction": "output",
+          "bits": [ 72 ]
+        },
+        "m_axis_tid": {
+          "direction": "output",
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0", "0" ]
+        },
+        "m_axis_tdest": {
+          "direction": "output",
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0" ]
+        },
+        "m_axis_tuser": {
+          "direction": "output",
+          "bits": [ "0" ]
+        }
+      },
+      "cells": {
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143$and$91": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143.46-143.86"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 73 ],
+            "B": [ 74, 75 ],
+            "Y": [ 76, 77 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143$not$90": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143.24-143.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78, 79 ],
+            "Y": [ 80, 81 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143$or$92": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143.24-143.87"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80, 81 ],
+            "B": [ 76, 77 ],
+            "Y": [ 24, 25 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:146$shiftx$95": {
+          "hide_name": 1,
+          "type": "$shiftx",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000010000",
+            "B_SIGNED": "00000000000000000000000000000001",
+            "B_WIDTH": "00000000000000000000000000000111",
+            "Y_WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:146.58-146.98"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97 ],
+            "B": [ "0", "0", "0", 98, "0", "0", "0" ],
+            "Y": [ 99, 100, 101, 102, 103, 104, 105, 106 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:148$shiftx$99": {
+          "hide_name": 1,
+          "type": "$shiftx",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:148.59-148.74"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78, 79 ],
+            "B": [ 98 ],
+            "Y": [ 107 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:150$shiftx$101": {
+          "hide_name": 1,
+          "type": "$shiftx",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:150.58-150.73"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 108, 109 ],
+            "B": [ 98 ],
+            "Y": [ 110 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173$and$112": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173.35-173.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78, 79 ],
+            "B": [ 111, 112 ],
+            "Y": [ 113, 114 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173$not$111": {
+          "hide_name": 1,
+          "type": "$not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173.55-173.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74, 75 ],
+            "Y": [ 111, 112 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173$or$113": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173.18-173.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22, 23 ],
+            "B": [ 113, 114 ],
+            "Y": [ 115, 116 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174$and$114": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174.22-174.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74, 75 ],
+            "B": [ 78, 79 ],
+            "Y": [ 117, 118 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174$and$115": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174.22-174.82"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 117, 118 ],
+            "B": [ 73, 73 ],
+            "Y": [ 119, 120 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174$and$116": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174.22-174.135"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 119, 120 ],
+            "B": [ 108, 109 ],
+            "Y": [ 121, 122 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:180$logic_and$118": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:180.25-180.66"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107 ],
+            "B": [ 73 ],
+            "Y": [ 123 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:180$logic_and$119": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:180.25-180.81"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 123 ],
+            "B": [ 124 ],
+            "Y": [ 125 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_and$125": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.52-242.121"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 126 ],
+            "B": [ 127 ],
+            "Y": [ 128 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_not$121": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.52-242.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 129 ],
+            "Y": [ 126 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_not$123": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.102-242.120"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 125 ],
+            "Y": [ 130 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_or$124": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.80-242.120"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 131 ],
+            "B": [ 130 ],
+            "Y": [ 127 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_or$126": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.34-242.122"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 71 ],
+            "B": [ 128 ],
+            "Y": [ 132 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255$logic_not$128": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.30-255.48"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 70 ],
+            "Y": [ 131 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255$logic_or$129": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.13-255.48"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 71 ],
+            "B": [ 131 ],
+            "Y": [ 133 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106$and$156": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.40-106.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74, 75 ],
+            "B": [ 115, 116 ],
+            "Y": [ 134, 135 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106$logic_and$157": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.9-106.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 134, 135 ],
+            "Y": [ 136 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111$and$159": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.65-111.88"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74, 75 ],
+            "B": [ 121, 122 ],
+            "Y": [ 137, 138 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111$logic_and$161": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.18-111.89"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 124 ],
+            "B": [ 139 ],
+            "Y": [ 140 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111$logic_not$160": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.63-111.89"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 137, 138 ],
+            "Y": [ 139 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:123$add$162": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:123.51-123.75"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 141 ],
+            "B": [ "1" ],
+            "Y": [ 142, 143 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:123$shl$163": {
+          "hide_name": 1,
+          "type": "$shl",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:123.33-123.76"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "1" ],
+            "B": [ 142, 143 ],
+            "Y": [ 144, 145 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:132$add$164": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:132.51-132.68"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 146 ],
+            "B": [ "1" ],
+            "Y": [ 147, 148 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:132$shl$165": {
+          "hide_name": 1,
+          "type": "$shl",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:132.33-132.69"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "1" ],
+            "B": [ 147, 148 ],
+            "Y": [ 149, 150 ]
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:94$and$154": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:94.22-94.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 115, 116 ],
+            "B": [ 151, 152 ],
+            "Y": [ 153, 154 ]
+          }
+        },
+        "$flatten\\arb_inst.$procdff$511": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:145.1-157.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 155, 156 ],
+            "Q": [ 74, 75 ]
+          }
+        },
+        "$flatten\\arb_inst.$procdff$512": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:145.1-157.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 157 ],
+            "Q": [ 124 ]
+          }
+        },
+        "$flatten\\arb_inst.$procdff$513": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:145.1-157.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 158 ],
+            "Q": [ 98 ]
+          }
+        },
+        "$flatten\\arb_inst.$procdff$514": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:145.1-157.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 159, 160 ],
+            "Q": [ 151, 152 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$187": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:151.5-156.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:151.9-151.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 161, 162 ],
+            "B": [ "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 159, 160 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$189": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:151.5-156.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:151.9-151.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 163 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 158 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$191": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:151.5-156.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:151.9-151.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 164 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 157 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$193": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:151.5-156.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:151.9-151.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 165, 166 ],
+            "B": [ "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 155, 156 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$221": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:118.13-136.16|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:118.17-118.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 149, 150 ],
+            "B": [ 144, 145 ],
+            "S": [ 167 ],
+            "Y": [ 168, 169 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$233": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:118.13-136.16|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:118.17-118.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 146 ],
+            "B": [ 141 ],
+            "S": [ 167 ],
+            "Y": [ 170 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$245": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:118.13-136.16|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:118.17-118.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 171, 172 ],
+            "B": [ 173, 174 ],
+            "S": [ 167 ],
+            "Y": [ 175, 176 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$303": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:116.14-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:116.18-116.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 151, 152 ],
+            "B": [ 168, 169 ],
+            "S": [ 177 ],
+            "Y": [ 178, 179 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$312": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:116.14-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:116.18-116.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 170 ],
+            "S": [ 177 ],
+            "Y": [ 180 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$321": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:116.14-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:116.18-116.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 177 ],
+            "Y": [ 181 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$330": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:116.14-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:116.18-116.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0", "0" ],
+            "B": [ 175, 176 ],
+            "S": [ 177 ],
+            "Y": [ 182, 183 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$339": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.14-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.18-111.89"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 180 ],
+            "B": [ 98 ],
+            "S": [ 140 ],
+            "Y": [ 184 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$345": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.14-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.18-111.89"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 182, 183 ],
+            "B": [ 74, 75 ],
+            "S": [ 140 ],
+            "Y": [ 185, 186 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$351": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.14-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.18-111.89"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 181 ],
+            "B": [ 124 ],
+            "S": [ 140 ],
+            "Y": [ 187 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$357": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.14-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.18-111.89"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 178, 179 ],
+            "B": [ 151, 152 ],
+            "S": [ 140 ],
+            "Y": [ 188, 189 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$363": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.5-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.9-106.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 184 ],
+            "B": [ 98 ],
+            "S": [ 136 ],
+            "Y": [ 163 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$366": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.5-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.9-106.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 185, 186 ],
+            "B": [ 74, 75 ],
+            "S": [ 136 ],
+            "Y": [ 165, 166 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$369": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.5-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.9-106.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 187 ],
+            "B": [ 124 ],
+            "S": [ 136 ],
+            "Y": [ 164 ]
+          }
+        },
+        "$flatten\\arb_inst.$procmux$372": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.5-142.8|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.9-106.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 188, 189 ],
+            "B": [ 151, 152 ],
+            "S": [ 136 ],
+            "Y": [ 161, 162 ]
+          }
+        },
+        "$flatten\\arb_inst.\\priority_encoder_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:63$reduce_or$184": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:63.36-63.60|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 115, 116 ],
+            "Y": [ 177 ]
+          }
+        },
+        "$flatten\\arb_inst.\\priority_encoder_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:66$logic_not$186": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:66.38-66.58|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 115 ],
+            "Y": [ 146 ]
+          }
+        },
+        "$flatten\\arb_inst.\\priority_encoder_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:90$shl$182": {
+          "hide_name": 1,
+          "type": "$shl",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:90.27-90.46|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "0" ],
+            "B": [ 146 ],
+            "Y": [ 171, 172 ]
+          }
+        },
+        "$flatten\\arb_inst.\\priority_encoder_masked.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:63$reduce_or$184": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:63.36-63.60|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 153, 154 ],
+            "Y": [ 167 ]
+          }
+        },
+        "$flatten\\arb_inst.\\priority_encoder_masked.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:66$logic_not$186": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:66.38-66.58|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 153 ],
+            "Y": [ 141 ]
+          }
+        },
+        "$flatten\\arb_inst.\\priority_encoder_masked.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:90$shl$182": {
+          "hide_name": 1,
+          "type": "$shl",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000001",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:90.27-90.46|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "0" ],
+            "B": [ 141 ],
+            "Y": [ 173, 174 ]
+          }
+        },
+        "$procdff$515": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 190 ],
+            "Q": [ 73 ]
+          }
+        },
+        "$procdff$516": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 191, 192, 193, 194, 195, 196, 197, 198 ],
+            "Q": [ 62, 63, 64, 65, 66, 67, 68, 69 ]
+          }
+        },
+        "$procdff$518": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 199 ],
+            "Q": [ 70 ]
+          }
+        },
+        "$procdff$519": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 200 ],
+            "Q": [ 72 ]
+          }
+        },
+        "$procdff$523": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 201, 202, 203, 204, 205, 206, 207, 208 ],
+            "Q": [ 209, 210, 211, 212, 213, 214, 215, 216 ]
+          }
+        },
+        "$procdff$525": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 217 ],
+            "Q": [ 129 ]
+          }
+        },
+        "$procdff$526": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 218 ],
+            "Q": [ 219 ]
+          }
+        },
+        "$procdff$531": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000010000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:192.1-209.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235 ],
+            "Q": [ 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97 ]
+          }
+        },
+        "$procdff$533": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:192.1-209.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 236, 237 ],
+            "Q": [ 78, 79 ]
+          }
+        },
+        "$procdff$534": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:192.1-209.4"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 238, 239 ],
+            "Q": [ 108, 109 ]
+          }
+        },
+        "$procmux$374": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:303.9-303.12|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:303.5-307.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 240 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 217 ]
+          }
+        },
+        "$procmux$376": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:303.9-303.12|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:303.5-307.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 132 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 190 ]
+          }
+        },
+        "$procmux$378": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:303.9-303.12|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:303.5-307.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 241 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 199 ]
+          }
+        },
+        "$procmux$386": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:294.9-294.31|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:294.5-301.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 219 ],
+            "B": [ 110 ],
+            "S": [ 242 ],
+            "Y": [ 218 ]
+          }
+        },
+        "$procmux$390": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:294.9-294.31|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:294.5-301.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 209, 210, 211, 212, 213, 214, 215, 216 ],
+            "B": [ 99, 100, 101, 102, 103, 104, 105, 106 ],
+            "S": [ 242 ],
+            "Y": [ 201, 202, 203, 204, 205, 206, 207, 208 ]
+          }
+        },
+        "$procmux$407": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:285.18-285.43|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:285.14-292.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 72 ],
+            "B": [ 219 ],
+            "S": [ 243 ],
+            "Y": [ 244 ]
+          }
+        },
+        "$procmux$410": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:278.9-278.33|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:278.5-292.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 244 ],
+            "B": [ 110 ],
+            "S": [ 245 ],
+            "Y": [ 200 ]
+          }
+        },
+        "$procmux$417": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:285.18-285.43|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:285.14-292.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 62, 63, 64, 65, 66, 67, 68, 69 ],
+            "B": [ 209, 210, 211, 212, 213, 214, 215, 216 ],
+            "S": [ 243 ],
+            "Y": [ 246, 247, 248, 249, 250, 251, 252, 253 ]
+          }
+        },
+        "$procmux$420": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:278.9-278.33|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:278.5-292.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 246, 247, 248, 249, 250, 251, 252, 253 ],
+            "B": [ 99, 100, 101, 102, 103, 104, 105, 106 ],
+            "S": [ 245 ],
+            "Y": [ 191, 192, 193, 194, 195, 196, 197, 198 ]
+          }
+        },
+        "$procmux$423": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:264.18-264.31|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:264.14-269.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 71 ],
+            "Y": [ 254 ]
+          }
+        },
+        "$procmux$429": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:264.18-264.31|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:264.14-269.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 129 ],
+            "B": [ "0" ],
+            "S": [ 71 ],
+            "Y": [ 255 ]
+          }
+        },
+        "$procmux$435": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:264.18-264.31|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:264.14-269.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 70 ],
+            "B": [ 129 ],
+            "S": [ 71 ],
+            "Y": [ 256 ]
+          }
+        },
+        "$procmux$442": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.13-255.48|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.9-263.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "1" ],
+            "S": [ 133 ],
+            "Y": [ 257 ]
+          }
+        },
+        "$procmux$448": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.13-255.48|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.9-263.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 70 ],
+            "B": [ 125 ],
+            "S": [ 133 ],
+            "Y": [ 258 ]
+          }
+        },
+        "$procmux$454": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.13-255.48|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.9-263.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ "0" ],
+            "S": [ 133 ],
+            "Y": [ 259 ]
+          }
+        },
+        "$procmux$460": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.13-255.48|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.9-263.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 125 ],
+            "B": [ 129 ],
+            "S": [ 133 ],
+            "Y": [ 260 ]
+          }
+        },
+        "$procmux$465": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.9-253.30|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.5-269.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 259 ],
+            "S": [ 73 ],
+            "Y": [ 242 ]
+          }
+        },
+        "$procmux$468": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.9-253.30|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.5-269.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 257 ],
+            "S": [ 73 ],
+            "Y": [ 245 ]
+          }
+        },
+        "$procmux$471": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.9-253.30|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.5-269.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 255 ],
+            "B": [ 260 ],
+            "S": [ 73 ],
+            "Y": [ 240 ]
+          }
+        },
+        "$procmux$474": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.9-253.30|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.5-269.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 256 ],
+            "B": [ 258 ],
+            "S": [ 73 ],
+            "Y": [ 241 ]
+          }
+        },
+        "$procmux$477": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.9-253.30|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:253.5-269.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 254 ],
+            "B": [ "0" ],
+            "S": [ 73 ],
+            "Y": [ 243 ]
+          }
+        },
+        "$procmux$479": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.13-195.29|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.9-203.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 79 ],
+            "B": [ 23 ],
+            "S": [ 25 ],
+            "Y": [ 261 ]
+          }
+        },
+        "$procmux$481": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:206.9-206.12|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:206.5-208.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 261 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 237 ]
+          }
+        },
+        "$procmux$489": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.13-195.29|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.9-203.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 108 ],
+            "B": [ 26 ],
+            "S": [ 24 ],
+            "Y": [ 238 ]
+          }
+        },
+        "$procmux$495": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.13-195.29|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.9-203.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 82, 83, 84, 85, 86, 87, 88, 89 ],
+            "B": [ 4, 5, 6, 7, 8, 9, 10, 11 ],
+            "S": [ 24 ],
+            "Y": [ 220, 221, 222, 223, 224, 225, 226, 227 ]
+          }
+        },
+        "$procmux$499": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.13-195.29|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.9-203.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 109 ],
+            "B": [ 27 ],
+            "S": [ 25 ],
+            "Y": [ 239 ]
+          }
+        },
+        "$procmux$501": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.13-195.29|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.9-203.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 78 ],
+            "B": [ 22 ],
+            "S": [ 24 ],
+            "Y": [ 262 ]
+          }
+        },
+        "$procmux$503": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:206.9-206.12|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:206.5-208.8"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 262 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 236 ]
+          }
+        },
+        "$procmux$507": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.13-195.29|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:195.9-203.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 90, 91, 92, 93, 94, 95, 96, 97 ],
+            "B": [ 12, 13, 14, 15, 16, 17, 18, 19 ],
+            "S": [ 25 ],
+            "Y": [ 228, 229, 230, 231, 232, 233, 234, 235 ]
+          }
+        }
+      },
+      "netnames": {
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143$and$91_Y": {
+          "hide_name": 1,
+          "bits": [ 76, 77 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143.46-143.86"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143$not$90_Y": {
+          "hide_name": 1,
+          "bits": [ 80, 81 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:143.24-143.42"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173$and$112_Y": {
+          "hide_name": 1,
+          "bits": [ 113, 114 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173.35-173.61"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173$not$111_Y": {
+          "hide_name": 1,
+          "bits": [ 111, 112 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:173.55-173.61"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174$and$114_Y": {
+          "hide_name": 1,
+          "bits": [ 117, 118 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174.22-174.47"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174$and$115_Y": {
+          "hide_name": 1,
+          "bits": [ 119, 120 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:174.22-174.82"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:180$logic_and$118_Y": {
+          "hide_name": 1,
+          "bits": [ 123 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:180.25-180.66"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_and$125_Y": {
+          "hide_name": 1,
+          "bits": [ 128 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.52-242.121"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_not$121_Y": {
+          "hide_name": 1,
+          "bits": [ 126 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.52-242.75"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_not$122_Y": {
+          "hide_name": 1,
+          "bits": [ 131 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.80-242.98"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_not$123_Y": {
+          "hide_name": 1,
+          "bits": [ 130 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.102-242.120"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242$logic_or$124_Y": {
+          "hide_name": 1,
+          "bits": [ 127 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:242.80-242.120"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255$logic_or$129_Y": {
+          "hide_name": 1,
+          "bits": [ 133 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:255.13-255.48"
+          }
+        },
+        "$0\\m_axis_tdata_reg[7:0]": {
+          "hide_name": 1,
+          "bits": [ 191, 192, 193, 194, 195, 196, 197, 198 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          }
+        },
+        "$0\\m_axis_tlast_reg[0:0]": {
+          "hide_name": 1,
+          "bits": [ 200 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          }
+        },
+        "$0\\m_axis_tready_int_reg[0:0]": {
+          "hide_name": 1,
+          "bits": [ 190 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          }
+        },
+        "$0\\m_axis_tvalid_reg[0:0]": {
+          "hide_name": 1,
+          "bits": [ 199 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          }
+        },
+        "$0\\s_axis_tdata_reg[15:0]": {
+          "hide_name": 1,
+          "bits": [ 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:192.1-209.4"
+          }
+        },
+        "$0\\s_axis_tlast_reg[1:0]": {
+          "hide_name": 1,
+          "bits": [ 238, 239 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:192.1-209.4"
+          }
+        },
+        "$0\\s_axis_tvalid_reg[1:0]": {
+          "hide_name": 1,
+          "bits": [ 236, 237 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:192.1-209.4"
+          }
+        },
+        "$0\\temp_m_axis_tdata_reg[7:0]": {
+          "hide_name": 1,
+          "bits": [ 201, 202, 203, 204, 205, 206, 207, 208 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          }
+        },
+        "$0\\temp_m_axis_tlast_reg[0:0]": {
+          "hide_name": 1,
+          "bits": [ 218 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          }
+        },
+        "$0\\temp_m_axis_tvalid_reg[0:0]": {
+          "hide_name": 1,
+          "bits": [ 217 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:272.1-308.4"
+          }
+        },
+        "$2\\m_axis_tvalid_next[0:0]": {
+          "hide_name": 1,
+          "bits": [ 258 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:244.1-270.4"
+          }
+        },
+        "$2\\store_axis_int_to_output[0:0]": {
+          "hide_name": 1,
+          "bits": [ 257 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:244.1-270.4"
+          }
+        },
+        "$2\\store_axis_int_to_temp[0:0]": {
+          "hide_name": 1,
+          "bits": [ 259 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:244.1-270.4"
+          }
+        },
+        "$2\\store_axis_temp_to_output[0:0]": {
+          "hide_name": 1,
+          "bits": [ 254 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:244.1-270.4"
+          }
+        },
+        "$2\\temp_m_axis_tvalid_next[0:0]": {
+          "hide_name": 1,
+          "bits": [ 260 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:244.1-270.4"
+          }
+        },
+        "$3\\m_axis_tvalid_next[0:0]": {
+          "hide_name": 1,
+          "bits": [ 256 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:244.1-270.4"
+          }
+        },
+        "$3\\temp_m_axis_tvalid_next[0:0]": {
+          "hide_name": 1,
+          "bits": [ 255 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:244.1-270.4"
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106$and$156_Y": {
+          "hide_name": 1,
+          "bits": [ 134, 135 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.40-106.59"
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106$logic_and$157_Y": {
+          "hide_name": 1,
+          "bits": [ 136 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:106.9-106.59"
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111$and$159_Y": {
+          "hide_name": 1,
+          "bits": [ 137, 138 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.65-111.88"
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111$logic_and$161_Y": {
+          "hide_name": 1,
+          "bits": [ 140 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.18-111.89"
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111$logic_not$160_Y": {
+          "hide_name": 1,
+          "bits": [ 139 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:111.63-111.89"
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:123$add$162_Y": {
+          "hide_name": 1,
+          "bits": [ 142, 143 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:123$shl$163_Y": {
+          "hide_name": 1,
+          "bits": [ 144, 145 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:123.33-123.76"
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:132$add$164_Y": {
+          "hide_name": 1,
+          "bits": [ 147, 148 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\arb_inst.$/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:132$shl$165_Y": {
+          "hide_name": 1,
+          "bits": [ 149, 150 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:132.33-132.69"
+          }
+        },
+        "$flatten\\arb_inst.$0\\grant_encoded_reg[0:0]": {
+          "hide_name": 1,
+          "bits": [ 158 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:145.1-157.4"
+          }
+        },
+        "$flatten\\arb_inst.$0\\grant_reg[1:0]": {
+          "hide_name": 1,
+          "bits": [ 155, 156 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:145.1-157.4"
+          }
+        },
+        "$flatten\\arb_inst.$0\\grant_valid_reg[0:0]": {
+          "hide_name": 1,
+          "bits": [ 157 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:145.1-157.4"
+          }
+        },
+        "$flatten\\arb_inst.$0\\mask_reg[1:0]": {
+          "hide_name": 1,
+          "bits": [ 159, 160 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:145.1-157.4"
+          }
+        },
+        "$flatten\\arb_inst.$2\\grant_encoded_next[0:0]": {
+          "hide_name": 1,
+          "bits": [ 184 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$2\\grant_next[1:0]": {
+          "hide_name": 1,
+          "bits": [ 185, 186 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$2\\grant_valid_next[0:0]": {
+          "hide_name": 1,
+          "bits": [ 187 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$2\\mask_next[1:0]": {
+          "hide_name": 1,
+          "bits": [ 188, 189 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$3\\grant_encoded_next[0:0]": {
+          "hide_name": 1,
+          "bits": [ 180 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$3\\grant_next[1:0]": {
+          "hide_name": 1,
+          "bits": [ 182, 183 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$3\\grant_valid_next[0:0]": {
+          "hide_name": 1,
+          "bits": [ 181 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$3\\mask_next[1:0]": {
+          "hide_name": 1,
+          "bits": [ 178, 179 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$4\\grant_encoded_next[0:0]": {
+          "hide_name": 1,
+          "bits": [ 170 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$4\\grant_next[1:0]": {
+          "hide_name": 1,
+          "bits": [ 175, 176 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$flatten\\arb_inst.$4\\mask_next[1:0]": {
+          "hide_name": 1,
+          "bits": [ 168, 169 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:100.1-143.4"
+          }
+        },
+        "$procmux$407_Y": {
+          "hide_name": 1,
+          "bits": [ 244 ],
+          "attributes": {
+          }
+        },
+        "$procmux$417_Y": {
+          "hide_name": 1,
+          "bits": [ 246, 247, 248, 249, 250, 251, 252, 253 ],
+          "attributes": {
+          }
+        },
+        "$procmux$479_Y": {
+          "hide_name": 1,
+          "bits": [ 261 ],
+          "attributes": {
+          }
+        },
+        "$procmux$501_Y": {
+          "hide_name": 1,
+          "bits": [ 262 ],
+          "attributes": {
+          }
+        },
+        "acknowledge": {
+          "hide_name": 0,
+          "bits": [ 121, 122 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:118.20-118.31"
+          }
+        },
+        "arb_inst.acknowledge": {
+          "hide_name": 0,
+          "bits": [ 121, 122 ],
+          "attributes": {
+            "hdlname": "arb_inst acknowledge",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:53.37-53.48"
+          }
+        },
+        "arb_inst.clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "hdlname": "arb_inst clk",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:49.37-49.40"
+          }
+        },
+        "arb_inst.grant": {
+          "hide_name": 0,
+          "bits": [ 74, 75 ],
+          "attributes": {
+            "hdlname": "arb_inst grant",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:55.37-55.42"
+          }
+        },
+        "arb_inst.grant_encoded": {
+          "hide_name": 0,
+          "bits": [ 98 ],
+          "attributes": {
+            "hdlname": "arb_inst grant_encoded",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:57.37-57.50"
+          }
+        },
+        "arb_inst.grant_encoded_next": {
+          "hide_name": 0,
+          "bits": [ 163 ],
+          "attributes": {
+            "hdlname": "arb_inst grant_encoded_next",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:62.48-62.66"
+          }
+        },
+        "arb_inst.grant_encoded_reg": {
+          "hide_name": 0,
+          "bits": [ 98 ],
+          "attributes": {
+            "hdlname": "arb_inst grant_encoded_reg",
+            "init": "0",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:62.25-62.42"
+          }
+        },
+        "arb_inst.grant_next": {
+          "hide_name": 0,
+          "bits": [ 165, 166 ],
+          "attributes": {
+            "hdlname": "arb_inst grant_next",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:60.32-60.42"
+          }
+        },
+        "arb_inst.grant_reg": {
+          "hide_name": 0,
+          "bits": [ 74, 75 ],
+          "attributes": {
+            "hdlname": "arb_inst grant_reg",
+            "init": "00",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:60.17-60.26"
+          }
+        },
+        "arb_inst.grant_valid": {
+          "hide_name": 0,
+          "bits": [ 124 ],
+          "attributes": {
+            "hdlname": "arb_inst grant_valid",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:56.37-56.48"
+          }
+        },
+        "arb_inst.grant_valid_next": {
+          "hide_name": 0,
+          "bits": [ 164 ],
+          "attributes": {
+            "hdlname": "arb_inst grant_valid_next",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:61.26-61.42"
+          }
+        },
+        "arb_inst.grant_valid_reg": {
+          "hide_name": 0,
+          "bits": [ 124 ],
+          "attributes": {
+            "hdlname": "arb_inst grant_valid_reg",
+            "init": "0",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:61.5-61.20"
+          }
+        },
+        "arb_inst.mask_next": {
+          "hide_name": 0,
+          "bits": [ 161, 162 ],
+          "attributes": {
+            "hdlname": "arb_inst mask_next",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:83.31-83.40"
+          }
+        },
+        "arb_inst.mask_reg": {
+          "hide_name": 0,
+          "bits": [ 151, 152 ],
+          "attributes": {
+            "hdlname": "arb_inst mask_reg",
+            "init": "00",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:83.17-83.25"
+          }
+        },
+        "arb_inst.masked_request_index": {
+          "hide_name": 0,
+          "bits": [ 141 ],
+          "attributes": {
+            "hdlname": "arb_inst masked_request_index",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:86.26-86.46"
+          }
+        },
+        "arb_inst.masked_request_mask": {
+          "hide_name": 0,
+          "bits": [ 173, 174 ],
+          "attributes": {
+            "hdlname": "arb_inst masked_request_mask",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:87.18-87.37"
+          }
+        },
+        "arb_inst.masked_request_valid": {
+          "hide_name": 0,
+          "bits": [ 167 ],
+          "attributes": {
+            "hdlname": "arb_inst masked_request_valid",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:85.6-85.26"
+          }
+        },
+        "arb_inst.priority_encoder_inst.input_padded": {
+          "hide_name": 0,
+          "bits": [ 115, 116 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_inst input_padded",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:53.14-53.26|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          }
+        },
+        "arb_inst.priority_encoder_inst.input_unencoded": {
+          "hide_name": 0,
+          "bits": [ 115, 116 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_inst input_unencoded",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:43.37-43.52|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          }
+        },
+        "arb_inst.priority_encoder_inst.output_encoded": {
+          "hide_name": 0,
+          "bits": [ 146 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_inst output_encoded",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:45.37-45.51|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          }
+        },
+        "arb_inst.priority_encoder_inst.output_unencoded": {
+          "hide_name": 0,
+          "bits": [ 171, 172 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_inst output_unencoded",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:46.37-46.53|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          }
+        },
+        "arb_inst.priority_encoder_inst.output_valid": {
+          "hide_name": 0,
+          "bits": [ 177 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_inst output_valid",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:44.37-44.49|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          }
+        },
+        "arb_inst.priority_encoder_inst.stage_enc[0]": {
+          "hide_name": 0,
+          "bits": [ 146 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_inst stage_enc[0]",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:56.16-56.25|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          }
+        },
+        "arb_inst.priority_encoder_inst.stage_valid[0]": {
+          "hide_name": 0,
+          "bits": [ 177 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_inst stage_valid[0]",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:55.16-55.27|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:76.1-81.2"
+          }
+        },
+        "arb_inst.priority_encoder_masked.input_padded": {
+          "hide_name": 0,
+          "bits": [ 153, 154 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_masked input_padded",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:53.14-53.26|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          }
+        },
+        "arb_inst.priority_encoder_masked.input_unencoded": {
+          "hide_name": 0,
+          "bits": [ 153, 154 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_masked input_unencoded",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:43.37-43.52|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          }
+        },
+        "arb_inst.priority_encoder_masked.output_encoded": {
+          "hide_name": 0,
+          "bits": [ 141 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_masked output_encoded",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:45.37-45.51|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          }
+        },
+        "arb_inst.priority_encoder_masked.output_unencoded": {
+          "hide_name": 0,
+          "bits": [ 173, 174 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_masked output_unencoded",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:46.37-46.53|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          }
+        },
+        "arb_inst.priority_encoder_masked.output_valid": {
+          "hide_name": 0,
+          "bits": [ 167 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_masked output_valid",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:44.37-44.49|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          }
+        },
+        "arb_inst.priority_encoder_masked.stage_enc[0]": {
+          "hide_name": 0,
+          "bits": [ 141 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_masked stage_enc[0]",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:56.16-56.25|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          }
+        },
+        "arb_inst.priority_encoder_masked.stage_valid[0]": {
+          "hide_name": 0,
+          "bits": [ 167 ],
+          "attributes": {
+            "hdlname": "arb_inst priority_encoder_masked stage_valid[0]",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v:55.16-55.27|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:93.1-98.2"
+          }
+        },
+        "arb_inst.request": {
+          "hide_name": 0,
+          "bits": [ 115, 116 ],
+          "attributes": {
+            "hdlname": "arb_inst request",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:52.37-52.44"
+          }
+        },
+        "arb_inst.request_index": {
+          "hide_name": 0,
+          "bits": [ 146 ],
+          "attributes": {
+            "hdlname": "arb_inst request_index",
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:69.26-69.39"
+          }
+        },
+        "arb_inst.request_mask": {
+          "hide_name": 0,
+          "bits": [ 171, 172 ],
+          "attributes": {
+            "hdlname": "arb_inst request_mask",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:70.18-70.30"
+          }
+        },
+        "arb_inst.request_valid": {
+          "hide_name": 0,
+          "bits": [ 177 ],
+          "attributes": {
+            "hdlname": "arb_inst request_valid",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:68.6-68.19"
+          }
+        },
+        "arb_inst.rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "hdlname": "arb_inst rst",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:163.1-171.2|/mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v:50.37-50.40"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:70.42-70.45"
+          }
+        },
+        "current_s_tdata": {
+          "hide_name": 0,
+          "bits": [ 99, 100, 101, 102, 103, 104, 105, 106 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:146.23-146.38"
+          }
+        },
+        "current_s_tlast": {
+          "hide_name": 0,
+          "bits": [ 110 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:150.23-150.38"
+          }
+        },
+        "current_s_tvalid": {
+          "hide_name": 0,
+          "bits": [ 107 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:148.23-148.39"
+          }
+        },
+        "grant": {
+          "hide_name": 0,
+          "bits": [ 74, 75 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:119.20-119.25"
+          }
+        },
+        "grant_encoded": {
+          "hide_name": 0,
+          "bits": [ 98 ],
+          "attributes": {
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:121.23-121.36"
+          }
+        },
+        "grant_valid": {
+          "hide_name": 0,
+          "bits": [ 124 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:120.6-120.17"
+          }
+        },
+        "m_axis_tdata": {
+          "hide_name": 0,
+          "bits": [ 62, 63, 64, 65, 66, 67, 68, 69 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:88.43-88.55"
+          }
+        },
+        "m_axis_tdata_int": {
+          "hide_name": 0,
+          "bits": [ 99, 100, 101, 102, 103, 104, 105, 106 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:133.23-133.39"
+          }
+        },
+        "m_axis_tdata_reg": {
+          "hide_name": 0,
+          "bits": [ 62, 63, 64, 65, 66, 67, 68, 69 ],
+          "attributes": {
+            "init": "00000000",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:212.22-212.38"
+          }
+        },
+        "m_axis_tdest": {
+          "hide_name": 0,
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:94.43-94.55"
+          }
+        },
+        "m_axis_tid": {
+          "hide_name": 0,
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:93.43-93.53"
+          }
+        },
+        "m_axis_tid_int": {
+          "hide_name": 0,
+          "bits": [ 263, 264, 265, 266, 267, 268, 269, 270, "0" ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:138.23-138.37"
+          }
+        },
+        "m_axis_tkeep": {
+          "hide_name": 0,
+          "bits": [ "1" ],
+          "attributes": {
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:89.43-89.55"
+          }
+        },
+        "m_axis_tlast": {
+          "hide_name": 0,
+          "bits": [ 72 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:92.43-92.55"
+          }
+        },
+        "m_axis_tlast_int": {
+          "hide_name": 0,
+          "bits": [ 110 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:137.23-137.39"
+          }
+        },
+        "m_axis_tlast_reg": {
+          "hide_name": 0,
+          "bits": [ 72 ],
+          "attributes": {
+            "init": "0",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:215.22-215.38"
+          }
+        },
+        "m_axis_tready": {
+          "hide_name": 0,
+          "bits": [ 71 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:91.43-91.56"
+          }
+        },
+        "m_axis_tready_int_early": {
+          "hide_name": 0,
+          "bits": [ 132 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:141.23-141.46"
+          }
+        },
+        "m_axis_tready_int_reg": {
+          "hide_name": 0,
+          "bits": [ 73 ],
+          "attributes": {
+            "init": "0",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:136.23-136.44"
+          }
+        },
+        "m_axis_tuser": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "single_bit_vector": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:95.43-95.55"
+          }
+        },
+        "m_axis_tvalid": {
+          "hide_name": 0,
+          "bits": [ 70 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:90.43-90.56"
+          }
+        },
+        "m_axis_tvalid_int": {
+          "hide_name": 0,
+          "bits": [ 125 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:135.23-135.40"
+          }
+        },
+        "m_axis_tvalid_next": {
+          "hide_name": 0,
+          "bits": [ 241 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:214.48-214.66"
+          }
+        },
+        "m_axis_tvalid_reg": {
+          "hide_name": 0,
+          "bits": [ 70 ],
+          "attributes": {
+            "init": "0",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:214.22-214.39"
+          }
+        },
+        "request": {
+          "hide_name": 0,
+          "bits": [ 115, 116 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:117.20-117.27"
+          }
+        },
+        "rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:71.42-71.45"
+          }
+        },
+        "s_axis_tdata": {
+          "hide_name": 0,
+          "bits": [ 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:76.43-76.55"
+          }
+        },
+        "s_axis_tdata_reg": {
+          "hide_name": 0,
+          "bits": [ 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97 ],
+          "attributes": {
+            "init": "0000000000000000",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:124.30-124.46"
+          }
+        },
+        "s_axis_tdest": {
+          "hide_name": 0,
+          "bits": [ 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:82.43-82.55"
+          }
+        },
+        "s_axis_tid": {
+          "hide_name": 0,
+          "bits": [ 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:81.43-81.53"
+          }
+        },
+        "s_axis_tkeep": {
+          "hide_name": 0,
+          "bits": [ 20, 21 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:77.43-77.55"
+          }
+        },
+        "s_axis_tlast": {
+          "hide_name": 0,
+          "bits": [ 26, 27 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:80.43-80.55"
+          }
+        },
+        "s_axis_tlast_reg": {
+          "hide_name": 0,
+          "bits": [ 108, 109 ],
+          "attributes": {
+            "init": "00",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:127.30-127.46"
+          }
+        },
+        "s_axis_tready": {
+          "hide_name": 0,
+          "bits": [ 24, 25 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:79.43-79.56"
+          }
+        },
+        "s_axis_tuser": {
+          "hide_name": 0,
+          "bits": [ 60, 61 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:83.43-83.55"
+          }
+        },
+        "s_axis_tvalid": {
+          "hide_name": 0,
+          "bits": [ 22, 23 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:78.43-78.56"
+          }
+        },
+        "s_axis_tvalid_reg": {
+          "hide_name": 0,
+          "bits": [ 78, 79 ],
+          "attributes": {
+            "init": "00",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:126.30-126.47"
+          }
+        },
+        "store_axis_int_to_output": {
+          "hide_name": 0,
+          "bits": [ 245 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:229.5-229.29"
+          }
+        },
+        "store_axis_int_to_temp": {
+          "hide_name": 0,
+          "bits": [ 242 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:230.5-230.27"
+          }
+        },
+        "store_axis_temp_to_output": {
+          "hide_name": 0,
+          "bits": [ 243 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:231.5-231.30"
+          }
+        },
+        "temp_m_axis_tdata_reg": {
+          "hide_name": 0,
+          "bits": [ 209, 210, 211, 212, 213, 214, 215, 216 ],
+          "attributes": {
+            "init": "00000000",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:220.22-220.43"
+          }
+        },
+        "temp_m_axis_tlast_reg": {
+          "hide_name": 0,
+          "bits": [ 219 ],
+          "attributes": {
+            "init": "0",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:223.22-223.43"
+          }
+        },
+        "temp_m_axis_tvalid_next": {
+          "hide_name": 0,
+          "bits": [ 240 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:222.53-222.76"
+          }
+        },
+        "temp_m_axis_tvalid_reg": {
+          "hide_name": 0,
+          "bits": [ 129 ],
+          "attributes": {
+            "init": "0",
+            "src": "/mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v:222.22-222.44"
+          }
+        }
+      }
+    }
+  }
+}

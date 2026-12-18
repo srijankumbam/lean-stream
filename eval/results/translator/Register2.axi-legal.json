@@ -1,0 +1,43 @@
+{
+  "instance": "Register2",
+  "block": "axis_register",
+  "parameters": {
+    "DATA_WIDTH": 8,
+    "KEEP_ENABLE": 0,
+    "LAST_ENABLE": 1,
+    "ID_ENABLE": 0,
+    "DEST_ENABLE": 0,
+    "USER_ENABLE": 0,
+    "REG_TYPE": 2
+  },
+  "mode": "axi-legal",
+  "cycles": 10000,
+  "seed": 6010,
+  "mismatches": 0,
+  "comparisons": 80000,
+  "port_mismatches": {
+    "s_axis_tready": 0,
+    "m_axis_tdata": 0,
+    "m_axis_tkeep": 0,
+    "m_axis_tvalid": 0,
+    "m_axis_tlast": 0,
+    "m_axis_tid": 0,
+    "m_axis_tdest": 0,
+    "m_axis_tuser": 0
+  },
+  "first_mismatch": null,
+  "stalled_lane_cycles": 3808,
+  "source_stability_violations": 0,
+  "pinned_commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+  "yosys_version": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "verilator_version": "Verilator 5.055 devel rev v5.054-650-g33beccb5b (mod)",
+  "cell_counts": {
+    "$logic_and": 1,
+    "$logic_not": 3,
+    "$logic_or": 3,
+    "$dff": 7,
+    "$mux": 21
+  },
+  "register_bits": 21,
+  "zero_completion": {}
+}

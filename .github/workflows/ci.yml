@@ -17,5 +17,7 @@ jobs:
         run: bash scripts/check_hygiene.sh
       - name: Build with warnings as errors
         run: lake build --wfail
+      - name: Specification statement lock
+        run: python scripts/spec_lock.py --check
       - name: Axiom allowlist
         run: bash scripts/check_axioms.sh

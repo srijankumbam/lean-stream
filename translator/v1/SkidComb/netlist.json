@@ -1,0 +1,517 @@
+{
+  "creator": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "modules": {
+    "skidbuffer": {
+      "attributes": {
+        "hdlname": "skidbuffer",
+        "dynports": "00000000000000000000000000000001",
+        "top": "00000000000000000000000000000001",
+        "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:81.1-501.10"
+      },
+      "parameter_default_values": {
+        "DW": "00000000000000000000000000001000",
+        "OPT_INITIAL": "1",
+        "OPT_LOWPOWER": "0",
+        "OPT_OUTREG": "0",
+        "OPT_PASSTHROUGH": "0"
+      },
+      "ports": {
+        "i_clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "i_reset": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "i_valid": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "o_ready": {
+          "direction": "output",
+          "bits": [ 5 ]
+        },
+        "i_data": {
+          "direction": "input",
+          "bits": [ 6, 7, 8, 9, 10, 11, 12, 13 ]
+        },
+        "o_valid": {
+          "direction": "output",
+          "bits": [ 14 ]
+        },
+        "i_ready": {
+          "direction": "input",
+          "bits": [ 15 ]
+        },
+        "o_data": {
+          "direction": "output",
+          "bits": [ 16, 17, 18, 19, 20, 21, 22, 23 ]
+        }
+      },
+      "cells": {
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137$logic_and$30": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.13-137.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 5 ],
+            "Y": [ 24 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137$logic_and$32": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.37-137.56"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14 ],
+            "B": [ 25 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137$logic_and$33": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.12-137.57"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "B": [ 26 ],
+            "Y": [ 27 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137$logic_not$31": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.48-137.56"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:160$logic_not$41": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:160.20-160.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28 ],
+            "Y": [ 5 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172$logic_and$44": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172.21-172.53"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29 ],
+            "B": [ 30 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172$logic_not$42": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172.21-172.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "Y": [ 29 ]
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172$logic_or$43": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172.34-172.52"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 28 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$procdff$74": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:147.3-153.21"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 16, 17, 18, 19, 20, 21, 22, 23 ],
+            "Q": [ 31, 32, 33, 34, 35, 36, 37, 38 ]
+          }
+        },
+        "$procdff$75": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:134.3-141.17"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 39 ],
+            "Q": [ 28 ]
+          }
+        },
+        "$procmux$58": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:152.12-152.64|/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:152.8-153.21"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6, 7, 8, 9, 10, 11, 12, 13 ],
+            "B": [ 31, 32, 33, 34, 35, 36, 37, 38 ],
+            "S": [ 28 ],
+            "Y": [ 16, 17, 18, 19, 20, 21, 22, 23 ]
+          }
+        },
+        "$procmux$66": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:140.12-140.19|/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:140.8-141.17"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28 ],
+            "B": [ "0" ],
+            "S": [ 15 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$procmux$69": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.12-137.57|/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.8-141.17"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40 ],
+            "B": [ "1" ],
+            "S": [ 27 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$procmux$72": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:135.7-135.14|/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:135.3-141.17"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 39 ]
+          }
+        }
+      },
+      "netnames": {
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137$logic_and$30_Y": {
+          "hide_name": 1,
+          "bits": [ 24 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.13-137.31"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137$logic_and$32_Y": {
+          "hide_name": 1,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.37-137.56"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137$logic_and$33_Y": {
+          "hide_name": 1,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.12-137.57"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137$logic_not$31_Y": {
+          "hide_name": 1,
+          "bits": [ 25 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:137.48-137.56"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172$logic_not$42_Y": {
+          "hide_name": 1,
+          "bits": [ 29 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172.21-172.29"
+          }
+        },
+        "$/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172$logic_or$43_Y": {
+          "hide_name": 1,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:172.34-172.52"
+          }
+        },
+        "$0\\LOGIC.r_valid[0:0]": {
+          "hide_name": 1,
+          "bits": [ 39 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:134.3-141.17"
+          }
+        },
+        "$procmux$66_Y": {
+          "hide_name": 1,
+          "bits": [ 40 ],
+          "attributes": {
+          }
+        },
+        "$procmux$69_Y": {
+          "hide_name": 1,
+          "bits": [ 41 ],
+          "attributes": {
+          }
+        },
+        "LOGIC.r_data": {
+          "hide_name": 0,
+          "bits": [ 31, 32, 33, 34, 35, 36, 37, 38 ],
+          "attributes": {
+            "init": "00000000",
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:129.16-129.22"
+          }
+        },
+        "LOGIC.r_valid": {
+          "hide_name": 0,
+          "bits": [ 28 ],
+          "attributes": {
+            "init": "0",
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:128.9-128.16"
+          }
+        },
+        "i_clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:92.16-92.21"
+          }
+        },
+        "i_data": {
+          "hide_name": 0,
+          "bits": [ 6, 7, 8, 9, 10, 11, 12, 13 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:95.23-95.29"
+          }
+        },
+        "i_ready": {
+          "hide_name": 0,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:97.16-97.23"
+          }
+        },
+        "i_reset": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:92.23-92.30"
+          }
+        },
+        "i_valid": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:93.16-93.23"
+          }
+        },
+        "o_data": {
+          "hide_name": 0,
+          "bits": [ 16, 17, 18, 19, 20, 21, 22, 23 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:98.23-98.29"
+          }
+        },
+        "o_ready": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:94.17-94.24"
+          }
+        },
+        "o_valid": {
+          "hide_name": 0,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:96.17-96.24"
+          }
+        },
+        "unused": {
+          "hide_name": 0,
+          "bits": [ "0" ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:230.7-230.13"
+          }
+        },
+        "w_data": {
+          "hide_name": 0,
+          "bits": [ 31, 32, 33, 34, 35, 36, 37, 38 ],
+          "attributes": {
+            "src": "/mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v:102.16-102.22"
+          }
+        }
+      }
+    }
+  }
+}

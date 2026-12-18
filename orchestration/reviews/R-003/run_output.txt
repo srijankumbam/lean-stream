@@ -1,0 +1,26 @@
+=== Exp1_SeqGeneralRefuted ===
+'R003.Exp1.not_seqLatencyGeneral' depends on axioms: [propext, Classical.choice, Quot.sound]
+[(0, false, false, true, false),
+ (1, true, false, false, false),
+ (2, true, false, true, false),
+ (3, true, false, false, false),
+ (4, true, true, true, false),
+ (5, true, false, false, false)]
+=== Exp2_CompositionZoo ===
+["wire: L=0 A=0 B=0 C=0 spurious=false outStable=true refinesId=true",
+ "readyOnValid: L=0 A=0 B=0 C=0 spurious=false outStable=true refinesId=true",
+ "skidComb: L=0 A=1 B=1 C=1 spurious=false outStable=true refinesId=true",
+ "skidReg: L=1 A=1 B=1 C=2 spurious=false outStable=true refinesId=true",
+ "simpleReg: L=1 A=1 B=unbounded C=1 spurious=false outStable=true refinesId=true",
+ "srlFifo2: L=1 A=1 B=1 C=2 spurious=false outStable=true refinesId=true",
+ "srlFifo3: L=2 A=1 B=1 C=3 spurious=false outStable=true refinesId=true",
+ "spoofer: L=0 A=1 B=unbounded C=0 spurious=true outStable=true refinesId=false",
+ "bubbler: L=0 A=1 B=unbounded C=0 spurious=false outStable=true refinesId=true"]
+["81 pairs checked at H=7, 3 violations",
+ "General-A spoofer ⨾ simpleReg: needs 3 > claimed 2 (a spurious=true; v3 applies=false)",
+ "General-A spoofer ⨾ spoofer: needs 3 > claimed 2 (a spurious=true; v3 applies=false)",
+ "General-A spoofer ⨾ bubbler: needs 3 > claimed 2 (a spurious=true; v3 applies=false)"]
+
+real	4m17.539s
+user	0m0.091s
+sys	0m0.136s

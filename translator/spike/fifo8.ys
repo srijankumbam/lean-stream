@@ -1,0 +1,8 @@
+read_verilog /mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_fifo.v
+chparam -set DATA_WIDTH 8 -set KEEP_ENABLE 0 -set LAST_ENABLE 1 -set ID_ENABLE 0 -set DEST_ENABLE 0 -set USER_ENABLE 0 -set DEPTH 8 axis_fifo
+prep -top axis_fifo
+flatten
+memory_map
+opt_clean
+write_json translator/spike/fifo8.json
+

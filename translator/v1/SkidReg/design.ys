@@ -1,0 +1,10 @@
+read_verilog -sv /mnt/c/dev/scratch/rtl/wb2axip/rtl/skidbuffer.v
+chparam -set DW 8 -set OPT_PASSTHROUGH 0 -set OPT_INITIAL 1 -set OPT_OUTREG 1 -set OPT_LOWPOWER 0 skidbuffer
+prep -top skidbuffer
+flatten -noscopeinfo
+memory_map
+rename -top skidbuffer
+opt_expr
+opt_clean
+check -assert
+write_json /mnt/c/dev/lean-stream/translator/v1/SkidReg/netlist.json

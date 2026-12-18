@@ -1,0 +1,94 @@
+﻿{
+  "rtl_root": "C:/dev/scratch/rtl",
+  "seed": 6010,
+  "cycles": 10000,
+  "blocks": [
+    {
+      "repo": "wb2axip", "commit": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+      "top": "skidbuffer", "frontend": "read_verilog -sv",
+      "files": ["rtl/skidbuffer.v"], "includes": [], "defines": [],
+      "clock": "i_clk", "reset": "i_reset",
+      "source": {"valid": "i_valid", "ready": "o_ready", "payload": ["i_data"], "sink_ready": "i_ready"},
+      "parameters": {"DW": 8, "OPT_PASSTHROUGH": 0, "OPT_INITIAL": 1},
+      "instances": {
+        "SkidComb": {"OPT_OUTREG": 0, "OPT_LOWPOWER": 0},
+        "SkidReg": {"OPT_OUTREG": 1, "OPT_LOWPOWER": 0},
+        "SkidLowpower": {"OPT_OUTREG": 1, "OPT_LOWPOWER": 1}
+      }
+    },
+    {
+      "repo": "verilog-axis", "commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+      "top": "axis_register", "frontend": "read_verilog -sv",
+      "files": ["rtl/axis_register.v"], "includes": [], "defines": [],
+      "clock": "clk", "reset": "rst", "source": "axis",
+      "parameters": {"DATA_WIDTH": 8, "KEEP_ENABLE": 0, "LAST_ENABLE": 1, "ID_ENABLE": 0, "DEST_ENABLE": 0, "USER_ENABLE": 0},
+      "instances": {"Register0": {"REG_TYPE": 0}, "Register1": {"REG_TYPE": 1}, "Register2": {"REG_TYPE": 2}}
+    },
+    {
+      "repo": "verilog-axis", "commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+      "top": "axis_pipeline_register", "frontend": "read_verilog -sv",
+      "files": ["rtl/axis_pipeline_register.v", "rtl/axis_register.v"], "includes": [], "defines": [],
+      "clock": "clk", "reset": "rst", "source": "axis",
+      "parameters": {"DATA_WIDTH": 8, "KEEP_ENABLE": 0, "LAST_ENABLE": 1, "ID_ENABLE": 0, "DEST_ENABLE": 0, "USER_ENABLE": 0, "REG_TYPE": 2},
+      "instances": {"Pipeline1": {"LENGTH": 1}, "Pipeline2": {"LENGTH": 2}, "Pipeline4": {"LENGTH": 4}}
+    },
+    {
+      "repo": "verilog-axis", "commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+      "top": "axis_srl_fifo", "frontend": "read_verilog -sv",
+      "files": ["rtl/axis_srl_fifo.v"], "includes": [], "defines": [],
+      "clock": "clk", "reset": "rst", "source": "axis",
+      "parameters": {"DATA_WIDTH": 8, "KEEP_ENABLE": 0, "LAST_ENABLE": 1, "ID_ENABLE": 0, "DEST_ENABLE": 0, "USER_ENABLE": 0},
+      "instances": {"Srl2": {"DEPTH": 2}, "Srl4": {"DEPTH": 4}, "Srl16": {"DEPTH": 16}}
+    },
+    {
+      "repo": "verilog-axis", "commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+      "top": "axis_fifo", "frontend": "read_verilog -sv",
+      "files": ["rtl/axis_fifo.v"], "includes": [], "defines": [],
+      "clock": "clk", "reset": "rst", "source": "axis",
+      "parameters": {"DATA_WIDTH": 8, "KEEP_ENABLE": 0, "LAST_ENABLE": 1, "ID_ENABLE": 0, "DEST_ENABLE": 0, "USER_ENABLE": 0, "OUTPUT_FIFO_ENABLE": 0, "FRAME_FIFO": 0, "RAM_PIPELINE": 1},
+      "instances": {"Fifo4": {"DEPTH": 4}, "Fifo16": {"DEPTH": 16}, "Fifo64": {"DEPTH": 64}}
+    },
+    {
+      "repo": "verilog-axis", "commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+      "top": "axis_arb_mux", "frontend": "read_verilog -sv",
+      "files": ["rtl/axis_arb_mux.v", "rtl/arbiter.v", "rtl/priority_encoder.v"], "includes": [], "defines": [],
+      "clock": "clk", "reset": "rst", "source": "axis",
+      "parameters": {"DATA_WIDTH": 8, "KEEP_ENABLE": 0, "LAST_ENABLE": 1, "ID_ENABLE": 0, "DEST_ENABLE": 0, "USER_ENABLE": 0, "ARB_TYPE_ROUND_ROBIN": 1, "ARB_LSB_HIGH_PRIORITY": 1},
+      "instances": {"Arb2": {"S_COUNT": 2}, "Arb4": {"S_COUNT": 4}, "Arb8": {"S_COUNT": 8}}
+    },
+    {
+      "repo": "verilog-axis", "commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+      "top": "axis_adapter", "frontend": "read_verilog -sv",
+      "files": ["rtl/axis_adapter.v"], "includes": [], "defines": [],
+      "clock": "clk", "reset": "rst", "source": "axis",
+      "parameters": {"ID_ENABLE": 0, "DEST_ENABLE": 0, "USER_ENABLE": 0},
+      "instances": {
+        "AdapterUp": {"S_DATA_WIDTH": 8, "M_DATA_WIDTH": 32, "S_KEEP_ENABLE": 0, "M_KEEP_ENABLE": 1},
+        "AdapterDown": {"S_DATA_WIDTH": 32, "M_DATA_WIDTH": 8, "S_KEEP_ENABLE": 1, "M_KEEP_ENABLE": 0},
+        "AdapterBypass": {"S_DATA_WIDTH": 8, "M_DATA_WIDTH": 8, "S_KEEP_ENABLE": 0, "M_KEEP_ENABLE": 0}
+      }
+    },
+    {
+      "repo": "basejump_stl", "commit": "c398e4394d52d8988ea1affd458c552452e78129",
+      "top": "bsg_ready_to_credit_flow_converter", "frontend": "read_verilog -sv",
+      "files": ["bsg_misc/bsg_defines.sv", "bsg_misc/bsg_counter_up_down_variable.sv", "bsg_dataflow/bsg_ready_to_credit_flow_converter.sv"],
+      "includes": ["bsg_misc"], "defines": ["BSG_HIDE_FROM_SYNTHESIS"],
+      "clock": "clk_i", "reset": "reset_i",
+      "source": {"valid": "v_i", "ready": "ready_and_o", "payload": [], "sink_ready": "credit_i"},
+      "parameters": {"decimation_p": 1},
+      "instances": {
+        "Credit2": {"credit_initial_p": 2, "credit_max_val_p": 2},
+        "Credit4": {"credit_initial_p": 4, "credit_max_val_p": 4},
+        "Credit8": {"credit_initial_p": 4, "credit_max_val_p": 8}
+      }
+    },
+    {
+      "repo": "itch-fpga", "commit": "b38c51633eb610492da9109d61fb1a969851baff",
+      "top": "parser_top", "frontend": "read_slang",
+      "files": ["rtl/itch_pkg.sv", "rtl/moldudp64_rx.sv", "rtl/itch_parser.sv", "rtl/parser_top.sv"],
+      "includes": [], "defines": [], "clock": "clk", "reset": "rst",
+      "source": {"valid": "s_tvalid", "ready": "s_tready", "payload": ["s_tdata", "s_tlast"], "sink_ready": "cmd_ready"},
+      "parameters": {}, "instances": {"Parser": {}}
+    }
+  ]
+}

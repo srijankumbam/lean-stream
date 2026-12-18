@@ -1,0 +1,10 @@
+read_verilog -sv /mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_fifo.v
+chparam -set DATA_WIDTH 8 -set KEEP_ENABLE 0 -set LAST_ENABLE 1 -set ID_ENABLE 0 -set DEST_ENABLE 0 -set USER_ENABLE 0 -set OUTPUT_FIFO_ENABLE 0 -set FRAME_FIFO 0 -set RAM_PIPELINE 1 -set DEPTH 16 axis_fifo
+prep -top axis_fifo
+flatten -noscopeinfo
+memory_map
+rename -top axis_fifo
+opt_expr
+opt_clean
+check -assert
+write_json /mnt/c/dev/lean-stream/translator/v1/Fifo16/netlist.json

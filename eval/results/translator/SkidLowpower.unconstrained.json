@@ -1,0 +1,36 @@
+{
+  "instance": "SkidLowpower",
+  "block": "skidbuffer",
+  "parameters": {
+    "DW": 8,
+    "OPT_PASSTHROUGH": 0,
+    "OPT_INITIAL": 1,
+    "OPT_OUTREG": 1,
+    "OPT_LOWPOWER": 1
+  },
+  "mode": "unconstrained",
+  "cycles": 10000,
+  "seed": 6010,
+  "mismatches": 0,
+  "comparisons": 30000,
+  "port_mismatches": {
+    "o_ready": 0,
+    "o_valid": 0,
+    "o_data": 0
+  },
+  "first_mismatch": null,
+  "stalled_lane_cycles": 3552,
+  "source_stability_violations": 3543,
+  "pinned_commit": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+  "yosys_version": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "verilator_version": "Verilator 5.055 devel rev v5.054-650-g33beccb5b (mod)",
+  "cell_counts": {
+    "$logic_and": 3,
+    "$logic_not": 3,
+    "$logic_or": 2,
+    "$dff": 4,
+    "$mux": 12
+  },
+  "register_bits": 18,
+  "zero_completion": {}
+}

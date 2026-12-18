@@ -1,0 +1,10 @@
+read_slang --top parser_top /mnt/c/dev/scratch/rtl/itch-fpga/rtl/itch_pkg.sv /mnt/c/dev/scratch/rtl/itch-fpga/rtl/moldudp64_rx.sv /mnt/c/dev/scratch/rtl/itch-fpga/rtl/itch_parser.sv /mnt/c/dev/scratch/rtl/itch-fpga/rtl/parser_top.sv
+hierarchy -top parser_top
+prep -top parser_top
+flatten -noscopeinfo
+memory_map
+rename -top parser_top
+opt_expr
+opt_clean
+check -assert
+write_json /mnt/c/dev/lean-stream/translator/v1/Parser/netlist.json

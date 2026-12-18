@@ -9,3 +9,6 @@ require mathlib from git
 
 @[default_target]
 lean_lib StreamLib where
+
+lean_exe netlistSim where
+  root := `StreamLib.Netlist.Simulate

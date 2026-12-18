@@ -1,0 +1,10 @@
+read_verilog -sv /mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_register.v
+chparam -set DATA_WIDTH 8 -set KEEP_ENABLE 0 -set LAST_ENABLE 1 -set ID_ENABLE 0 -set DEST_ENABLE 0 -set USER_ENABLE 0 -set REG_TYPE 2 axis_register
+prep -top axis_register
+flatten -noscopeinfo
+memory_map
+rename -top axis_register
+opt_expr
+opt_clean
+check -assert
+write_json /mnt/c/dev/lean-stream/translator/v1/Register2/netlist.json

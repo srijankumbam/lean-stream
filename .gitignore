@@ -32,3 +32,7 @@ Thumbs.db
 research/notes/
 research/Lean verification audit.md
 research/private/
+
+# Translator run logs
+translator/**/*.log
+eval/results/translator/**/*.log

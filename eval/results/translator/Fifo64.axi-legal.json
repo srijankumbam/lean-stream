@@ -1,0 +1,61 @@
+{
+  "instance": "Fifo64",
+  "block": "axis_fifo",
+  "parameters": {
+    "DATA_WIDTH": 8,
+    "KEEP_ENABLE": 0,
+    "LAST_ENABLE": 1,
+    "ID_ENABLE": 0,
+    "DEST_ENABLE": 0,
+    "USER_ENABLE": 0,
+    "OUTPUT_FIFO_ENABLE": 0,
+    "FRAME_FIFO": 0,
+    "RAM_PIPELINE": 1,
+    "DEPTH": 64
+  },
+  "mode": "axi-legal",
+  "cycles": 10000,
+  "seed": 6010,
+  "mismatches": 0,
+  "comparisons": 140000,
+  "port_mismatches": {
+    "s_axis_tready": 0,
+    "m_axis_tdata": 0,
+    "m_axis_tkeep": 0,
+    "m_axis_tvalid": 0,
+    "m_axis_tlast": 0,
+    "m_axis_tid": 0,
+    "m_axis_tdest": 0,
+    "m_axis_tuser": 0,
+    "pause_ack": 0,
+    "status_depth": 0,
+    "status_depth_commit": 0,
+    "status_overflow": 0,
+    "status_bad_frame": 0,
+    "status_good_frame": 0
+  },
+  "first_mismatch": null,
+  "stalled_lane_cycles": 790,
+  "source_stability_violations": 0,
+  "pinned_commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+  "yosys_version": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "verilator_version": "Verilator 5.055 devel rev v5.054-650-g33beccb5b (mod)",
+  "cell_counts": {
+    "$eq": 2,
+    "$logic_or": 5,
+    "$or": 1,
+    "$logic_and": 8,
+    "$logic_not": 3,
+    "$add": 2,
+    "$sub": 2,
+    "$not": 20,
+    "$and": 456,
+    "$mux": 328,
+    "$dff": 76
+  },
+  "register_bits": 635,
+  "zero_completion": {
+    "uninitialized_register": 594,
+    "x": 135
+  }
+}

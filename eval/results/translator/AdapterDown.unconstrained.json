@@ -1,0 +1,43 @@
+{
+  "instance": "AdapterDown",
+  "block": "axis_adapter",
+  "parameters": {
+    "ID_ENABLE": 0,
+    "DEST_ENABLE": 0,
+    "USER_ENABLE": 0,
+    "S_DATA_WIDTH": 32,
+    "M_DATA_WIDTH": 8,
+    "S_KEEP_ENABLE": 1,
+    "M_KEEP_ENABLE": 0
+  },
+  "mode": "unconstrained",
+  "cycles": 10000,
+  "seed": 6010,
+  "mismatches": 0,
+  "comparisons": 80000,
+  "port_mismatches": {
+    "s_axis_tready": 0,
+    "m_axis_tdata": 0,
+    "m_axis_tkeep": 0,
+    "m_axis_tvalid": 0,
+    "m_axis_tlast": 0,
+    "m_axis_tid": 0,
+    "m_axis_tdest": 0,
+    "m_axis_tuser": 0
+  },
+  "first_mismatch": null,
+  "stalled_lane_cycles": 4401,
+  "source_stability_violations": 4401,
+  "pinned_commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+  "yosys_version": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "verilator_version": "Verilator 5.055 devel rev v5.054-650-g33beccb5b (mod)",
+  "cell_counts": {
+    "$logic_not": 5,
+    "$logic_and": 3,
+    "$logic_or": 1,
+    "$mux": 29,
+    "$dff": 7
+  },
+  "register_bits": 48,
+  "zero_completion": {}
+}

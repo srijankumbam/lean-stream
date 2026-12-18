@@ -1,0 +1,8 @@
+read_verilog /mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_register.v
+chparam -set DATA_WIDTH 8 -set KEEP_ENABLE 0 -set LAST_ENABLE 1 -set ID_ENABLE 0 -set DEST_ENABLE 0 -set USER_ENABLE 0 -set REG_TYPE 1 axis_register
+prep -top axis_register
+flatten
+memory_map
+opt_clean
+write_json translator/spike/simple.json
+

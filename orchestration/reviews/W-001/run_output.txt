@@ -1,0 +1,60 @@
+=== Exp1_BeatMap ===
+"upsizer r=4 lastMask=0 H=8: L=1 A=0 C=1 B=0"
+"upsizer r=4 lastMask=18 H=8: L=1 A=0 C=1 B=0"
+"upsizer r=2 lastMask=0 H=8: L=1 A=0 C=1 B=0"
+"downsizer lens=[4] H=6: L=4 A=3 C=4 B=4"
+"downsizer lens=[4] H=8: L=4 A=3 C=4 B=6"
+"downsizer lens=[1, 4, 2, 3] H=8: L=4 A=3 C=4 B=4"
+("upsizer refines chunking (r=4, last on items 1,4), H=8", true)
+'W001.Exp1.beatMapReduces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W001.Exp1.up2_nonVacuousMap' does not depend on any axioms
+=== Exp2_Arbiter ===
+"rrLock n=2 P=1 H=16 (3000 runs, ready≈4/8): min W = 3, merge-safe = true, sources ok = true"
+"rrLock n=2 P=2 H=16 (3000 runs, ready≈4/8): min W = 4, merge-safe = true, sources ok = true"
+"rrLock n=2 P=3 H=16 (3000 runs, ready≈4/8): min W = 5, merge-safe = true, sources ok = true"
+"rrLock n=3 P=2 H=16 (3000 runs, ready≈4/8): min W = 7, merge-safe = true, sources ok = true"
+"rrLock n=3 P=3 H=20 (3000 runs, ready≈4/8): min W = 9, merge-safe = true, sources ok = true"
+"rrLock n=2 P=3 H=16 (3000 runs, ready≈8/8): min W = 5, merge-safe = true, sources ok = true"
+"rrLock n=3 P=3 H=20 (3000 runs, ready≈8/8): min W = 9, merge-safe = true, sources ok = true"
+("starvation without continuity: min W at H = 10, 20, 40", 10, 20, 40)
+'W001.Exp2.rrLock2_nonVacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Exp3_Credit ===
+"bsgSender C0=2 d=1 Cmax=3 w=2 H=8: CreditSafe=true PassThrough=true CreditLive(honest, 43740 runs)=true liveness fails on some dishonest run=true"
+"bsgSender C0=3 d=2 Cmax=4 w=3 H=8: CreditSafe=true PassThrough=true CreditLive(honest, 8526 runs)=true liveness fails on some dishonest run=true"
+"bsgSender C0=1 d=1 Cmax=1 w=1 H=8: CreditSafe=true PassThrough=true CreditLive(honest, 21250 runs)=true liveness fails on some dishonest run=true"
+"link C0=2 d=1 D=2 R=0 H=8: overflow=false inOrder=true L=1 (receiver Lr=1) A=1 (Lr+R+1=2) B=1 (C0 ≥ L0+R+d: true)"
+"link C0=3 d=1 D=3 R=1 H=8: overflow=false inOrder=true L=2 (receiver Lr=2) A=2 (Lr+R+1=4) B=2 (C0 ≥ L0+R+d: true)"
+"link C0=4 d=1 D=4 R=2 H=8: overflow=false inOrder=true L=3 (receiver Lr=3) A=3 (Lr+R+1=6) B=3 (C0 ≥ L0+R+d: true)"
+"link C0=4 d=2 D=4 R=1 H=8: overflow=false inOrder=true L=3 (receiver Lr=3) A=3 (Lr+R+1=5) B=3 (C0 ≥ L0+R+d: true)"
+"link C0=4 d=1 D=4 R=0 H=8: overflow=false inOrder=true L=3 (receiver Lr=3) A=1 (Lr+R+1=4) B=1 (C0 ≥ L0+R+d: true)"
+"link C0=4 d=1 D=5 R=1 H=8: overflow=false inOrder=true L=3 (receiver Lr=4) A=2 (Lr+R+1=6) B=2 (C0 ≥ L0+R+d: true)"
+"link C0=5 d=1 D=5 R=1 H=8: overflow=false inOrder=true L=4 (receiver Lr=4) A=2 (Lr+R+1=6) B=2 (C0 ≥ L0+R+d: true)"
+"link C0=5 d=2 D=5 R=1 H=8: overflow=false inOrder=true L=4 (receiver Lr=4) A=3 (Lr+R+1=6) B=3 (C0 ≥ L0+R+d: true)"
+"link C0=3 d=1 D=3 R=1 H=9: overflow=false inOrder=true L=2 (receiver Lr=2) A=2 (Lr+R+1=4) B=2 (C0 ≥ L0+R+d: true)"
+"link C0=1 d=1 D=2 R=1 H=6: overflow=false inOrder=true L=1 (receiver Lr=1) A=2 (Lr+R+1=3) B=4 (C0 ≥ L0+R+d: false)"
+"link C0=1 d=1 D=2 R=1 H=8: overflow=false inOrder=true L=1 (receiver Lr=1) A=2 (Lr+R+1=3) B=5 (C0 ≥ L0+R+d: false)"
+"link C0=2 d=1 D=3 R=2 H=6: overflow=false inOrder=true L=1 (receiver Lr=2) A=3 (Lr+R+1=5) B=3 (C0 ≥ L0+R+d: false)"
+"link C0=2 d=1 D=3 R=2 H=8: overflow=false inOrder=true L=1 (receiver Lr=2) A=3 (Lr+R+1=5) B=4 (C0 ≥ L0+R+d: false)"
+"link C0=2 d=1 D=2 R=1 H=6: overflow=false inOrder=true L=1 (receiver Lr=1) A=2 (Lr+R+1=3) B=2 (C0 ≥ L0+R+d: false)"
+"link C0=2 d=1 D=2 R=1 H=8: overflow=false inOrder=true L=1 (receiver Lr=1) A=2 (Lr+R+1=3) B=3 (C0 ≥ L0+R+d: false)"
+"link C0=3 d=2 D=3 R=1 H=8: overflow=false inOrder=true L=2 (receiver Lr=2) A=3 (Lr+R+1=4) B=3 (C0 ≥ L0+R+d: false)"
+"link C0=3 d=1 D=2 R=0 H=6: overflow=true inOrder=false L=4 (receiver Lr=1) A=1 (Lr+R+1=2) B=1 (C0 ≥ L0+R+d: true)"
+"link C0=1 d=2 D=2 R=0 H=6: overflow=false inOrder=true L=1 (receiver Lr=1) A=5 (Lr+R+1=2) B=5 (C0 ≥ L0+R+d: false)"
+"link C0=1 d=2 D=2 R=0 H=8: overflow=false inOrder=true L=1 (receiver Lr=1) A=7 (Lr+R+1=2) B=7 (C0 ≥ L0+R+d: false)"
+("fifo;skid receiver, depth 3: min L0", 2)
+"link(fifo;skid, L0=2) C0=4 d=1 D=4 R=1 H=8: A=2 B=2 (R+d=2)"
+"link(fifo;skid, L0=2) C0=4 d=2 D=4 R=0 H=8: A=2 B=2 (R+d=2)"
+'W001.Exp3.bsg_nonVacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== Exp4_FifoOccupancy ===
+"srlFifo 1, horizon 8: min L0 (occupancy-aware) = 1, min L (plain) = 1"
+"srlFifo 2, horizon 8: min L0 (occupancy-aware) = 1, min L (plain) = 1"
+"srlFifo 3, horizon 8: min L0 (occupancy-aware) = 1, min L (plain) = 2"
+"srlFifo 4, horizon 8: min L0 (occupancy-aware) = 1, min L (plain) = 3"
+"srlFifo 5, horizon 8: min L0 (occupancy-aware) = 1, min L (plain) = 4"
+'W001.Exp4.occupancyToLatency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W001.Exp4.latency_imp_occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W001.Exp4.srlFifo2_nonVacuousQueued' does not depend on any axioms
+
+real	4m49.311s
+user	0m0.305s
+sys	0m0.353s

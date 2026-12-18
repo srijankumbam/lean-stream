@@ -1,0 +1,10 @@
+read_verilog -sv /mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_adapter.v
+chparam -set ID_ENABLE 0 -set DEST_ENABLE 0 -set USER_ENABLE 0 -set S_DATA_WIDTH 32 -set M_DATA_WIDTH 8 -set S_KEEP_ENABLE 1 -set M_KEEP_ENABLE 0 axis_adapter
+prep -top axis_adapter
+flatten -noscopeinfo
+memory_map
+rename -top axis_adapter
+opt_expr
+opt_clean
+check -assert
+write_json /mnt/c/dev/lean-stream/translator/v1/AdapterDown/netlist.json

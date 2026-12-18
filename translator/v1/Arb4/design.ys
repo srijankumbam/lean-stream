@@ -1,0 +1,10 @@
+read_verilog -sv /mnt/c/dev/scratch/rtl/verilog-axis/rtl/axis_arb_mux.v /mnt/c/dev/scratch/rtl/verilog-axis/rtl/arbiter.v /mnt/c/dev/scratch/rtl/verilog-axis/rtl/priority_encoder.v
+chparam -set DATA_WIDTH 8 -set KEEP_ENABLE 0 -set LAST_ENABLE 1 -set ID_ENABLE 0 -set DEST_ENABLE 0 -set USER_ENABLE 0 -set ARB_TYPE_ROUND_ROBIN 1 -set ARB_LSB_HIGH_PRIORITY 1 -set S_COUNT 4 axis_arb_mux
+prep -top axis_arb_mux
+flatten -noscopeinfo
+memory_map
+rename -top axis_arb_mux
+opt_expr
+opt_clean
+check -assert
+write_json /mnt/c/dev/lean-stream/translator/v1/Arb4/netlist.json

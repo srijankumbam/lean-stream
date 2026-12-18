@@ -1,0 +1,10 @@
+read_verilog -sv -I/mnt/c/dev/scratch/rtl/basejump_stl/bsg_misc -DBSG_HIDE_FROM_SYNTHESIS /mnt/c/dev/scratch/rtl/basejump_stl/bsg_misc/bsg_defines.sv /mnt/c/dev/scratch/rtl/basejump_stl/bsg_misc/bsg_counter_up_down_variable.sv /mnt/c/dev/scratch/rtl/basejump_stl/bsg_dataflow/bsg_ready_to_credit_flow_converter.sv
+chparam -set decimation_p 1 -set credit_initial_p 4 -set credit_max_val_p 8 bsg_ready_to_credit_flow_converter
+prep -top bsg_ready_to_credit_flow_converter
+flatten -noscopeinfo
+memory_map
+rename -top bsg_ready_to_credit_flow_converter
+opt_expr
+opt_clean
+check -assert
+write_json /mnt/c/dev/lean-stream/translator/v1/Credit8/netlist.json
