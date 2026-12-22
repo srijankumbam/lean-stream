@@ -1,0 +1,54 @@
+{
+  "job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc",
+  "config": {
+    "block": "axis_pipeline_register",
+    "params": {
+      "DATA_WIDTH": 8,
+      "REG_TYPE": 2,
+      "LENGTH": 1
+    },
+    "contract_bounds": {
+      "cap": 2,
+      "lat": 1,
+      "acc": 1
+    },
+    "property": "accept",
+    "engine": "smtbmc",
+    "smt_solver": "bitwuzla",
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "INDUCTION_FAILED",
+  "time_sec": 1.01,
+  "memory_kb": 23060,
+  "depth_reached": 19,
+  "strengthening_invariants_needed": true,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": "UNKNOWN (rc=4)",
+  "sby_returncode": 4,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "======== ABC command line \"version\""
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121492
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T01:15:56.494973+00:00",
+  "log_tail": "SBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] engine_0.basecase: finished (returncode=0)\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] engine_0.basecase: Status returned by engine for basecase: pass\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] engine_0.induction: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] engine_0.induction: ##   0:00:00  Writing trace to constraints file: engine_0/trace_induct.smtc\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] engine_0.induction: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace_induct.yw\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] engine_0.induction: ##   0:00:00  Status: failed\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] engine_0.induction: finished (returncode=1)\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] engine_0.induction: Status returned by engine for induction: FAIL\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] summary: engine_0 (smtbmc bitwuzla) returned pass for basecase\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] summary: engine_0 (smtbmc bitwuzla) returned FAIL for induction\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] summary: counterexample trace [induction]: /mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work/engine_0/trace_induct.vcd\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] summary:   failed assertion axis_pipeline_register_prop._witness_.check__mnt_c_dev_lean_stream_baseline_wrappers_axis_pipeline_register_prop_sv_195_assert_132 at /mnt/c/dev/lean-stream/baseline/wrappers/axis_pipeline_register_prop.sv:195.13-195.80\nSBY 20:15:56 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc/work] DONE (UNKNOWN, rc=4)"
+}

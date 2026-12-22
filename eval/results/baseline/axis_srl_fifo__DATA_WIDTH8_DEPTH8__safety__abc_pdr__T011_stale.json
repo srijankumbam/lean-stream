@@ -1,0 +1,56 @@
+{
+  "job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr",
+  "config": {
+    "block": "axis_srl_fifo",
+    "params": {
+      "DATA_WIDTH": 8,
+      "DEPTH": 8
+    },
+    "contract_bounds": {
+      "cap": 8,
+      "lat": 7,
+      "acc": 1
+    },
+    "property": "safety",
+    "engine": "abc_pdr",
+    "smt_solver": null,
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "TIMEOUT",
+  "time_sec": 60.025,
+  "memory_kb": null,
+  "depth_reached": 13,
+  "strengthening_invariants_needed": null,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": null,
+  "sby_returncode": -15,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "======== ABC command line \"version\""
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121492
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T01:05:40.711056+00:00",
+  "log_tail": "SBY 20:05:38 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: 8 : 0 8 230 501 1136 1628 4899 5254 1808 ~4084                          12    76     18.01 sec  T/O =  1  PRV =  6\nSBY 20:05:38 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: 8 : 0 8 230 501 1136 1628 4905 5276 1841 ~4084                           7    76     18.10 sec  T/O =  1  PRV =  6\nSBY 20:05:38 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: 8 : 0 8 230 501 1136 1628 4915 5299 1873 ~4084                          12    76     18.19 sec  T/O =  1  PRV =  6\nSBY 20:05:38 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: 8 : 0 8 230 501 1136 1628 4919 5325 1906 ~4084                          10    76     18.27 sec  T/O =  1  PRV =  6\nSBY 20:05:38 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: 8 : 0 8 230 501 1136 1628 4933 5344 1933 ~4084                          11    76     18.36 sec  T/O =  1  PRV =  6\nSBY 20:05:38 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: 8 : 0 8 230 501 1136 1628 4942 5369 1962 ~4084                          12    76     18.44 sec  T/O =  1  PRV =  6\nSBY 20:05:38 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: 8 : 0 8 230 501 1136 1628 4946 5381 1984 ~4084                           7    76     18.50 sec  T/O =  1  PRV =  6\nSBY 20:05:38 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: Timing out on output 7 in frame 8 (retrying in next anytime pass).\nSBY 20:05:38 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: 8 : 0 8 230 501 1136 1628 4946 5381 1984 ~4084                           0    76     18.50 sec  T/O =  2  PRV =  6\nSBY 20:05:40 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: 9 : 0 8 230 501 1136 1574 4563 4748 2243 156 ~4086                       0    76     19.72 sec  T/O =  2  PRV =  6\nSBY 20:05:40 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: All outputs solved or timed out in frame 9.\nSBY 20:05:40 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: Starting new anytime pass, reusing clauses.\nSBY 20:05:40 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: Frame Clauses                                                     Max Queue Flops Time\nSBY ---- Keyboard interrupt or external termination signal ----\nSBY 20:05:40 [/mnt/c/dev/lean-stream/baseline/runs/axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr/work] engine_0: terminating process",
+  "superseded": true,
+  "superseded_by": "axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__abc_pdr.json",
+  "superseded_reason": "T-011 pre-fix TIMEOUT (memory_kb=null, yosys_abc truncated); refreshed in T-017"
+}

@@ -1,0 +1,54 @@
+{
+  "job_id": "skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc",
+  "config": {
+    "block": "skidbuffer",
+    "params": {
+      "DW": 8,
+      "OPT_OUTREG": 0,
+      "OPT_LOWPOWER": 0
+    },
+    "contract_bounds": {
+      "cap": 1,
+      "lat": 0,
+      "acc": 1
+    },
+    "property": "safety",
+    "engine": "smtbmc",
+    "smt_solver": "bitwuzla",
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "INDUCTION_FAILED",
+  "time_sec": 2.36,
+  "memory_kb": 23732,
+  "depth_reached": 19,
+  "strengthening_invariants_needed": true,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": "UNKNOWN (rc=4)",
+  "sby_returncode": 4,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "======== ABC command line \"version\""
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121492
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T01:01:01.271453+00:00",
+  "log_tail": "SBY 20:01:00 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] engine_0.basecase: ##   0:00:01  Checking assumptions in step 18..\nSBY 20:01:00 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] engine_0.basecase: ##   0:00:01  Checking assertions in step 18..\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] engine_0.basecase: ##   0:00:01  Checking assumptions in step 19..\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] engine_0.basecase: ##   0:00:01  Checking assertions in step 19..\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] engine_0.basecase: ##   0:00:01  Status: passed\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] engine_0.basecase: finished (returncode=0)\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] engine_0.basecase: Status returned by engine for basecase: pass\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:02 (2)\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:02 (2)\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] summary: engine_0 (smtbmc bitwuzla) returned pass for basecase\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] summary: engine_0 (smtbmc bitwuzla) returned FAIL for induction\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] summary: counterexample trace [induction]: /mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work/engine_0/trace_induct.vcd\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] summary:   failed assertion skidbuffer_prop._witness_.check__mnt_c_dev_lean_stream_baseline_wrappers_skidbuffer_prop_sv_113_assert_133 at /mnt/c/dev/lean-stream/baseline/wrappers/skidbuffer_prop.sv:113.9-113.64\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] summary:   failed assertion skidbuffer_prop._witness_.check__mnt_c_dev_lean_stream_baseline_wrappers_skidbuffer_prop_sv_114_assert_139 at /mnt/c/dev/lean-stream/baseline/wrappers/skidbuffer_prop.sv:114.9-114.43\nSBY 20:01:01 [/mnt/c/dev/lean-stream/baseline/runs/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc/work] DONE (UNKNOWN, rc=4)"
+}

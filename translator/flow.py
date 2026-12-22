@@ -49,8 +49,8 @@ def rtl_args(block):
     return options, files
 
 
-def elaborate(name, block, params):
-    directory = WORK / name
+def elaborate(name, block, params, directory=None):
+    directory = directory or WORK / name
     directory.mkdir(parents=True, exist_ok=True)
     options, files = rtl_args(block)
     top = block["top"]

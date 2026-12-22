@@ -1,0 +1,36 @@
+{
+  "instance": "Credit8D2",
+  "block": "bsg_ready_to_credit_flow_converter",
+  "parameters": {
+    "decimation_p": 2,
+    "credit_initial_p": 4,
+    "credit_max_val_p": 8
+  },
+  "mode": "axi-legal",
+  "cycles": 10000,
+  "seed": 6010,
+  "mismatches": 0,
+  "comparisons": 20000,
+  "port_mismatches": {
+    "ready_and_o": 0,
+    "v_o": 0
+  },
+  "first_mismatch": null,
+  "stalled_lane_cycles": 2934,
+  "source_stability_violations": 0,
+  "pinned_commit": "c398e4394d52d8988ea1affd458c552452e78129",
+  "yosys_version": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "verilator_version": "Verilator 5.055 devel rev v5.054-650-g33beccb5b (mod)",
+  "cell_counts": {
+    "$reduce_bool": 1,
+    "$and": 1,
+    "$mux": 2,
+    "$add": 1,
+    "$sub": 1,
+    "$dff": 1
+  },
+  "register_bits": 4,
+  "zero_completion": {
+    "uninitialized_register": 4
+  }
+}

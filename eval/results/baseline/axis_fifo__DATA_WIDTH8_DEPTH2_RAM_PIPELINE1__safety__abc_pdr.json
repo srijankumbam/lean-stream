@@ -1,0 +1,56 @@
+{
+  "job_id": "axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr",
+  "config": {
+    "block": "axis_fifo",
+    "params": {
+      "DATA_WIDTH": 8,
+      "DEPTH": 2,
+      "RAM_PIPELINE": 1
+    },
+    "contract_bounds": {
+      "cap": 4,
+      "lat": 3,
+      "acc": 1
+    },
+    "property": "safety",
+    "engine": "abc_pdr",
+    "smt_solver": null,
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "TIMEOUT",
+  "time_sec": 60.041,
+  "memory_kb": 92304,
+  "depth_reached": 14,
+  "strengthening_invariants_needed": null,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": null,
+  "sby_returncode": 124,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "UC Berkeley, ABC 1.01 (compiled Dec 17 2026 06:32:36)"
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121500
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "basejump_stl": "c398e4394d52d8988ea1affd458c552452e78129",
+    "itch-fpga": "b38c51633eb610492da9109d61fb1a969851baff",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T17:18:23.525243+00:00",
+  "log_tail": "SBY 12:18:15 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 10 : 0 2 4 464 2221 2804 1954 1954 1497 223 329 ~5708                     5    57     16.91 sec  T/O =  1  PRV =  6\nSBY 12:18:15 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 10 : 0 2 4 464 2221 2804 1954 1955 1497 223 335 ~5708                     4    57     16.91 sec  T/O =  1  PRV =  6\nSBY 12:18:16 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 11 : 0 2 4 464 2221 2800 1954 1765 1251 125 29 -787 ~6811           5    57     18.25 sec  T/O =  1  PRV =  6\nSBY 12:18:16 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 11 : 0 2 4 464 2221 2800 1954 1765 1257 129 31 -743 ~6811           4    57     18.33 sec  T/O =  1  PRV =  6\nSBY 12:18:16 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 11 : 0 2 4 464 2221 2800 1954 1765 1258 132 33 -698 ~6811           5    57     18.40 sec  T/O =  1  PRV =  6\nSBY 12:18:16 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 11 : 0 2 4 464 2221 2800 1954 1765 1262 135 34 -657 ~6811           4    57     18.46 sec  T/O =  1  PRV =  6\nSBY 12:18:18 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 12 : ... 2 4 464 2221 2800 1954 1750 1239 104 23 9 -988 ~6922       5    57     19.94 sec  T/O =  1  PRV =  6\nSBY 12:18:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 13 : ... 2 4 464 2221 2800 1954 1746 1237 89 12 5 3 -1052 ~6842      4    57     21.05 sec  T/O =  1  PRV =  6\nSBY 12:18:20 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 14 : ... 4 464 2221 2800 1954 1745 1237 89 11 2 2 2 -1048 ~6824      4    57     22.01 sec  T/O =  1  PRV =  6\nSBY 12:18:20 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: Proved output 6 in frame 14.\nSBY 12:18:21 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: 15 : ... 464 2221 2800 1954 1745 1237 89 11 0 0 0 0 -1065 ~6836      0    57     22.98 sec  T/O =  1  PRV =  7\nSBY 12:18:21 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: Starting new anytime pass, reusing clauses.\nSBY 12:18:21 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: Frame Clauses                                                     Max Queue Flops Time\nSBY ---- Keyboard interrupt or external termination signal ----\nSBY 12:18:23 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__abc_pdr/work] engine_0: terminating process"
+}

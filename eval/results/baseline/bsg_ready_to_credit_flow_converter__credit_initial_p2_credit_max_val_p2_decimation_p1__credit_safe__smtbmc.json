@@ -1,0 +1,52 @@
+{
+  "job_id": "bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc",
+  "config": {
+    "block": "bsg_ready_to_credit_flow_converter",
+    "params": {
+      "credit_initial_p": 2,
+      "credit_max_val_p": 2,
+      "decimation_p": 1
+    },
+    "contract_bounds": {},
+    "property": "credit_safe",
+    "engine": "smtbmc",
+    "smt_solver": "bitwuzla",
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "INDUCTION_FAILED",
+  "time_sec": 0.71,
+  "memory_kb": 21268,
+  "depth_reached": 19,
+  "strengthening_invariants_needed": true,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": "UNKNOWN (rc=4)",
+  "sby_returncode": 4,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "UC Berkeley, ABC 1.01 (compiled Dec 17 2026 06:32:36)"
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121500
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "basejump_stl": "c398e4394d52d8988ea1affd458c552452e78129",
+    "itch-fpga": "b38c51633eb610492da9109d61fb1a969851baff",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T17:41:14.171845+00:00",
+  "log_tail": "SBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] engine_0.induction: ##   0:00:00  Assert failed in bsg_ready_to_credit_flow_converter_prop: /mnt/c/dev/lean-stream/baseline/wrappers/bsg_ready_to_credit_flow_converter_prop.sv:103.17-103.61 (_witness_.check__mnt_c_dev_lean_stream_baseline_wrappers_bsg_ready_to_credit_flow_converter_prop_sv_103_assert_43)\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] engine_0.induction: ##   0:00:00  Writing trace to VCD file: engine_0/trace_induct.vcd\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] engine_0.induction: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] engine_0.induction: ##   0:00:00  Writing trace to constraints file: engine_0/trace_induct.smtc\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] engine_0.induction: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace_induct.yw\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] engine_0.induction: ##   0:00:00  Status: failed\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] engine_0.induction: finished (returncode=1)\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] engine_0.induction: Status returned by engine for induction: FAIL\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] summary: engine_0 (smtbmc bitwuzla) returned pass for basecase\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] summary: engine_0 (smtbmc bitwuzla) returned FAIL for induction\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] summary: counterexample trace [induction]: /mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work/engine_0/trace_induct.vcd\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] summary:   failed assertion bsg_ready_to_credit_flow_converter_prop._witness_.check__mnt_c_dev_lean_stream_baseline_wrappers_bsg_ready_to_credit_flow_converter_prop_sv_103_assert_43 at /mnt/c/dev/lean-stream/baseline/wrappers/bsg_ready_to_credit_flow_converter_prop.sv:103.17-103.61\nSBY 12:41:14 [/mnt/c/dev/lean-stream/baseline/runs/bsg_ready_to_credit_flow_converter__credit_initial_p2_credit_max_val_p2_decimation_p1__credit_safe__smtbmc/work] DONE (UNKNOWN, rc=4)"
+}

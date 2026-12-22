@@ -1,0 +1,57 @@
+{
+  "job_id": "axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr",
+  "config": {
+    "block": "axis_adapter",
+    "params": {
+      "S_DATA_WIDTH": 8,
+      "M_DATA_WIDTH": 32,
+      "S_KEEP_ENABLE": 0,
+      "M_KEEP_ENABLE": 1
+    },
+    "contract_bounds": {
+      "cap": 2,
+      "lat": 1,
+      "acc": 1
+    },
+    "property": "out_stable",
+    "engine": "abc_pdr",
+    "smt_solver": null,
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "PASS",
+  "time_sec": 0.74,
+  "memory_kb": 32296,
+  "depth_reached": 4,
+  "strengthening_invariants_needed": false,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": "PASS (rc=0)",
+  "sby_returncode": 0,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "UC Berkeley, ABC 1.01 (compiled Dec 17 2026 06:32:36)"
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121500
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "basejump_stl": "c398e4394d52d8988ea1affd458c552452e78129",
+    "itch-fpga": "b38c51633eb610492da9109d61fb1a969851baff",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T17:38:44.106989+00:00",
+  "log_tail": "SBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: Push clause =     0.00 sec (  0.36 %)\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: Ternary sim =     0.00 sec (  4.30 %)\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: Containment =     0.00 sec (  0.07 %)\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: CNF compute =     0.00 sec (  1.25 %)\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: Refinement  =     0.00 sec (  0.00 %)\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: TOTAL       =     0.02 sec (100.00 %)\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: Property proved.  Time =     0.02 sec\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: Counter-example is not available.\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: finished (returncode=0)\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] engine_0: Status returned by engine: PASS\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] summary: engine_0 (abc pdr) returned PASS\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] summary: engine_0 did not produce any traces\nSBY 12:38:44 [/mnt/c/dev/lean-stream/baseline/runs/axis_adapter__S_DATA_WIDTH8_M_DATA_WIDTH32_S_KEEP_ENABLE0_M_KEEP_ENABLE1__out_stable__abc_pdr/work] DONE (PASS, rc=0)"
+}

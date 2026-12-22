@@ -1,0 +1,58 @@
+{
+  "job_id": "axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr",
+  "config": {
+    "block": "axis_arb_mux",
+    "params": {
+      "S_COUNT": 4,
+      "DATA_WIDTH": 8,
+      "ARB_TYPE_ROUND_ROBIN": 1,
+      "ARB_LSB_HIGH_PRIORITY": 1,
+      "MAX_PKT": 2,
+      "GAP": 0
+    },
+    "contract_bounds": {
+      "cap": 6,
+      "wait_bound": 7
+    },
+    "property": "safety",
+    "engine": "abc_pdr",
+    "smt_solver": null,
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "TIMEOUT",
+  "time_sec": 60.032,
+  "memory_kb": 59492,
+  "depth_reached": 16,
+  "strengthening_invariants_needed": null,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": null,
+  "sby_returncode": 124,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "UC Berkeley, ABC 1.01 (compiled Dec 17 2026 06:32:36)"
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121500
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "basejump_stl": "c398e4394d52d8988ea1affd458c552452e78129",
+    "itch-fpga": "b38c51633eb610492da9109d61fb1a969851baff",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T17:36:29.652652+00:00",
+  "log_tail": "SBY 12:36:28 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2690 12071 5027 2093 ~5342                                        10   126     26.74 sec  T/O = 13  PRV =  2\nSBY 12:36:28 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2695 12076 5041 2127 ~5342                                         7   126     26.88 sec  T/O = 13  PRV =  2\nSBY 12:36:28 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2701 12085 5049 2162 ~5342                                         9   126     27.03 sec  T/O = 13  PRV =  2\nSBY 12:36:28 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2703 12088 5061 2201 ~5342                                         7   126     27.18 sec  T/O = 13  PRV =  2\nSBY 12:36:28 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2707 12093 5072 2240 ~5342                                         8   126     27.31 sec  T/O = 13  PRV =  2\nSBY 12:36:28 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2715 12098 5086 2271 ~5342                                         8   126     27.45 sec  T/O = 13  PRV =  2\nSBY 12:36:28 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2720 12103 5099 2310 ~5342                                         7   126     27.61 sec  T/O = 13  PRV =  2\nSBY 12:36:29 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2725 12107 5114 2347 ~5342                                        10   126     27.74 sec  T/O = 13  PRV =  2\nSBY 12:36:29 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2735 12128 5125 2359 ~5342                                        17   130     27.86 sec  T/O = 13  PRV =  2\nSBY 12:36:29 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2740 12136 5138 2391 ~5342                                        16   130     27.99 sec  T/O = 13  PRV =  2\nSBY 12:36:29 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2742 12138 5141 2409 ~5342                                         7   130     28.06 sec  T/O = 13  PRV =  2\nSBY 12:36:29 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: Timing out on output 15 in frame 4 (retrying in next anytime pass).\nSBY 12:36:29 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: 4 : 0 2742 12138 5141 2409 ~5342                                         0   130     28.06 sec  T/O = 14  PRV =  2\nSBY ---- Keyboard interrupt or external termination signal ----\nSBY 12:36:29 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__abc_pdr/work] engine_0: terminating process"
+}

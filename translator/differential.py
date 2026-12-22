@@ -1,6 +1,7 @@
 """Seeded stimuli, Verilator harness, and full-port trace comparison."""
 import json
 import random
+import string
 
 from flow import CONFIG, ROOT, WORK, RESULTS, EDA, rtl_args, run, wsl_path
 
@@ -41,7 +42,7 @@ def write_candidates(path, inputs, source, block, mode):
             elif cycle % 256 < 160:
                 row[source["valid"]] = 0
                 row[source["sink_ready"]] = 1
-            if mode == "axi-legal" and row[block["reset"]]:
+            if mode != "unconstrained" and row[block["reset"]]:
                 row[source["valid"]] = 0
             f.write(" ".join(str(row[n]) for n in inputs) + "\n")
 
@@ -71,8 +72,51 @@ def write_packets(path):
                 break
 
 
-def build_harness(name, block, params, module):
-    directory = WORK / name
+def write_protocol_packets(path):
+    """Well-formed MoldUDP64 packets with randomized ITCH 5.0 book messages."""
+    rng = random.Random(CONFIG["seed"])
+    sequence = 1
+    written = 0
+
+    def number(width, limit=None):
+        return rng.randrange(limit if limit is not None else 1 << (width * 8)).to_bytes(width, "big")
+
+    def ascii_field(width):
+        return "".join(rng.choices(string.ascii_uppercase, k=width)).encode("ascii")
+
+    def message():
+        kind = rng.choice("AFECXDU")
+        data = kind.encode() + number(2) + number(2) + number(6, 86_400_000_000_000) + number(8)
+        if kind in "AF":
+            data += rng.choice([b"B", b"S"]) + number(4) + ascii_field(8) + number(4)
+            if kind == "F":
+                data += ascii_field(4)
+        elif kind in "EC":
+            data += number(4) + number(8)
+            if kind == "C":
+                data += rng.choice([b"Y", b"N"]) + number(4)
+        elif kind == "X":
+            data += number(4)
+        elif kind == "U":
+            data += number(8) + number(4) + number(4)
+        return data
+
+    with path.open("w", encoding="ascii") as f:
+        while written <= CONFIG["cycles"]:
+            count = rng.randint(1, 4)
+            packet = b"T016ITCH  " + sequence.to_bytes(8, "big") + count.to_bytes(2, "big")
+            for _ in range(count):
+                msg = message()
+                packet += len(msg).to_bytes(2, "big") + msg
+            for k, byte in enumerate(packet):
+                f.write(f"{byte} {int(k == len(packet) - 1)}\n")
+            sequence += count
+            written += len(packet)
+
+
+def build_harness(name, block, params, module, directory=None, x_policy="0"):
+    directory = directory or WORK / name
+    directory.mkdir(parents=True, exist_ok=True)
     inputs, outputs, source, lanes = port_info(module, block)
     idx = {n: k for k, n in enumerate(inputs)}
     valid, ready = source["valid"], source["ready"]
@@ -90,6 +134,7 @@ def build_harness(name, block, params, module):
     packet_setup = packet_drive = packet_advance = ""
     if parser:
         write_packets(directory / "packets.txt")
+        write_protocol_packets(directory / "packets.protocol-aware.txt")
         packet_setup = """std::ifstream packet(argv[4]);
     uint64_t byte = 0, last = 0;
     if (legal && !(packet >> byte >> last)) return 3;"""
@@ -99,10 +144,11 @@ def build_harness(name, block, params, module):
     credit_setup = credit_drive = credit_update = ""
     if block["top"] == "bsg_ready_to_credit_flow_converter":
         credit_setup = f"int credits = {params['credit_initial_p']};"
-        credit_drive = f"if (legal && credits >= {params['credit_max_val_p']}) row[{idx['credit_i']}] = 0;"
+        step = params['decimation_p']
+        credit_drive = f"if (legal && credits + {step} > {params['credit_max_val_p']}) row[{idx['credit_i']}] = 0;"
         credit_update = f"""if (legal) {{
             if (row[{idx[block['reset']]}]) credits = {params['credit_initial_p']};
-            else credits += int(row[{idx['credit_i']}]) - int(dut.v_o);
+            else credits += {step} * int(row[{idx['credit_i']}]) - int(dut.v_o);
         }}"""
     cpp = directory / "harness.cpp"
     top = block["top"]
@@ -114,8 +160,9 @@ def build_harness(name, block, params, module):
 #include <string>
 
 int main(int argc, char** argv) {{
-    if (argc != 5) return 2;
-    bool legal = std::string(argv[1]) == "axi-legal";
+    if (argc < 5) return 2;
+    Verilated::commandArgs(argc, argv);
+    bool legal = std::string(argv[1]) == "axi-legal" || std::string(argv[1]) == "protocol-aware";
     V{top} dut;
     std::ifstream candidates(argv[2]);
     std::ofstream stimulus(argv[3]);
@@ -156,13 +203,13 @@ int main(int argc, char** argv) {{
 }}
 """, encoding="ascii")
     options, files = rtl_args(block)
-    obj = directory / "obj_dir"
-    obj.mkdir(exist_ok=True)
+    obj = directory / "obj_dir" / x_policy
+    obj.mkdir(parents=True, exist_ok=True)
     cmd = [*EDA, "verilator", "--cc", "--exe", "--build", "-j", "2",
-           "--top-module", top, "--Mdir", wsl_path(obj), "--x-initial", "0",
-           "--x-assign", "0", "-Wno-fatal", *options,
+           "--top-module", top, "--Mdir", wsl_path(obj), "--x-initial", x_policy,
+           "--x-assign", x_policy, "-Wno-fatal", *options,
            *[f"-G{k}={v}" for k, v in params.items()], *files, wsl_path(cpp)]
-    run(cmd, directory / "verilator.log")
+    run(cmd, directory / f"verilator.{x_policy}.log")
     return obj / f"V{top}"
 
 
@@ -176,17 +223,20 @@ def read_trace(path, ports):
     return rows
 
 
-def compare(name, block, params, module, executable, metadata, versions, mode):
-    directory = WORK / name
+def compare(name, block, params, module, executable, metadata, versions, mode,
+            directory=None, results_dir=RESULTS, lean_command=None):
+    directory = directory or WORK / name
     inputs, outputs, source, lanes = port_info(module, block)
     candidates = directory / f"{mode}.candidates.txt"
     stimulus = directory / f"{mode}.stimulus.txt"
     rtl_path = directory / f"{mode}.rtl.txt"
     lean_path = directory / f"{mode}.lean.txt"
     write_candidates(candidates, inputs, source, block, mode)
+    packets = "packets.protocol-aware.txt" if mode == "protocol-aware" else "packets.txt"
     run(["wsl", wsl_path(executable), mode, wsl_path(candidates),
-         wsl_path(stimulus), wsl_path(directory / "packets.txt")], rtl_path)
-    run([str(ROOT / ".lake/build/bin/netlistSim.exe"), name, str(stimulus)], lean_path)
+         wsl_path(stimulus), wsl_path(directory / packets)], rtl_path)
+    lean_command = lean_command or [str(ROOT / ".lake/build/bin/netlistSim.exe")]
+    run([*lean_command, name, str(stimulus)], lean_path)
     rtl, lean, stim = read_trace(rtl_path, outputs), read_trace(lean_path, outputs), read_trace(stimulus, inputs)
     mismatches = dict.fromkeys(outputs, 0)
     bad_cycles = 0
@@ -219,7 +269,7 @@ def compare(name, block, params, module, executable, metadata, versions, mode):
                     if (previous[p] ^ current[p]) & mask:
                         violations += 1
                         break
-    if mode == "axi-legal" and violations:
+    if mode != "unconstrained" and violations:
         raise RuntimeError(f"{name}: {violations} source-stability violations")
     result = dict(instance=name, block=block["top"], parameters=params, mode=mode,
                   cycles=len(stim), seed=CONFIG["seed"], mismatches=bad_cycles,
@@ -228,8 +278,12 @@ def compare(name, block, params, module, executable, metadata, versions, mode):
                   pinned_commit=block["commit"], **versions, **metadata)
     if "cmd_valid" in outputs:
         result["parser_command_valid_cycles"] = sum(r[list(outputs).index("cmd_valid")] for r in rtl)
-    RESULTS.mkdir(parents=True, exist_ok=True)
-    (RESULTS / f"{name}.{mode}.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+        result["parser_command_transfers"] = sum(
+            r[list(outputs).index("cmd_valid")] and s[list(inputs).index("cmd_ready")]
+            for r, s in zip(rtl, stim))
+        result["parser_command_count"] = rtl[-1][list(outputs).index("p_cmd_count")]
+    results_dir.mkdir(parents=True, exist_ok=True)
+    (results_dir / f"{name}.{mode}.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(f"{name} {mode}: cycles={len(stim)} comparisons={result['comparisons']} "
           f"mismatches={bad_cycles} stalls={stalls} stability_violations={violations}", flush=True)
     return bad_cycles == 0

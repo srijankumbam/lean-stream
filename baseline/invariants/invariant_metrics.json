@@ -1,0 +1,2113 @@
+{
+  "total": 51,
+  "counts": {
+    "PASS": 51
+  },
+  "jobs": [
+    {
+      "baseline_job_id": "axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 2,
+        "RAM_PIPELINE": 1
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.894,
+      "memory_kb": 25148,
+      "invariant_file": "baseline/invariants/axis_fifo_inv.sv",
+      "invariant_lines": 3,
+      "assert_statements": 3,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 4,
+      "dut_signal_names": [
+        "dut.wr_ptr_reg",
+        "dut.wr_ptr_commit_reg",
+        "dut.rd_ptr_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.144,
+        "memory_kb": 25308,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 2,
+        "RAM_PIPELINE": 1
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.175,
+      "memory_kb": 25256,
+      "invariant_file": "baseline/invariants/axis_fifo_inv.sv",
+      "invariant_lines": 16,
+      "assert_statements": 7,
+      "dut_internal_signals": 4,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 8,
+      "dut_signal_names": [
+        "dut.wr_ptr_reg",
+        "dut.wr_ptr_commit_reg",
+        "dut.rd_ptr_reg",
+        "dut.m_axis_tvalid_pipe_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.956,
+        "memory_kb": 26980,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_fifo__DATA_WIDTH8_DEPTH2_RAM_PIPELINE1__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 2,
+        "RAM_PIPELINE": 1
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.935,
+      "memory_kb": 25824,
+      "invariant_file": "baseline/invariants/axis_fifo_inv.sv",
+      "invariant_lines": 18,
+      "assert_statements": 8,
+      "dut_internal_signals": 8,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 12,
+      "dut_signal_names": [
+        "dut.wr_ptr_reg",
+        "dut.wr_ptr_commit_reg",
+        "dut.rd_ptr_reg",
+        "dut.m_axis_tvalid_pipe_reg",
+        "dut.m_axis_pipe_reg[0]",
+        "dut.m_axis_pipe_reg[1]",
+        "dut.mem[0]",
+        "dut.mem[1]"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 3.731,
+        "memory_kb": 36832,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 4,
+        "RAM_PIPELINE": 1
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.469,
+      "memory_kb": 24080,
+      "invariant_file": "baseline/invariants/axis_fifo_inv.sv",
+      "invariant_lines": 3,
+      "assert_statements": 3,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 4,
+      "dut_signal_names": [
+        "dut.wr_ptr_reg",
+        "dut.wr_ptr_commit_reg",
+        "dut.rd_ptr_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.466,
+        "memory_kb": 28580,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 4,
+        "RAM_PIPELINE": 1
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 2.796,
+      "memory_kb": 24128,
+      "invariant_file": "baseline/invariants/axis_fifo_inv.sv",
+      "invariant_lines": 16,
+      "assert_statements": 7,
+      "dut_internal_signals": 4,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 8,
+      "dut_signal_names": [
+        "dut.wr_ptr_reg",
+        "dut.wr_ptr_commit_reg",
+        "dut.rd_ptr_reg",
+        "dut.m_axis_tvalid_pipe_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.038,
+        "memory_kb": 31128,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__safety__smtbmc",
+      "baseline_status": "TIMEOUT",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 4,
+        "RAM_PIPELINE": 1
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.169,
+      "memory_kb": 24608,
+      "invariant_file": "baseline/invariants/axis_fifo_inv.sv",
+      "invariant_lines": 18,
+      "assert_statements": 8,
+      "dut_internal_signals": 10,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 14,
+      "dut_signal_names": [
+        "dut.wr_ptr_reg",
+        "dut.wr_ptr_commit_reg",
+        "dut.rd_ptr_reg",
+        "dut.m_axis_tvalid_pipe_reg",
+        "dut.m_axis_pipe_reg[0]",
+        "dut.m_axis_pipe_reg[1]",
+        "dut.mem[0]",
+        "dut.mem[1]",
+        "dut.mem[2]",
+        "dut.mem[3]"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 6.161,
+        "memory_kb": 40452,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_fifo__DATA_WIDTH8_DEPTH8_RAM_PIPELINE1__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 8,
+        "RAM_PIPELINE": 1
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.09,
+      "memory_kb": 25220,
+      "invariant_file": "baseline/invariants/axis_fifo_inv.sv",
+      "invariant_lines": 3,
+      "assert_statements": 3,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 4,
+      "dut_signal_names": [
+        "dut.wr_ptr_reg",
+        "dut.wr_ptr_commit_reg",
+        "dut.rd_ptr_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.554,
+        "memory_kb": 25196,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_fifo__DATA_WIDTH8_DEPTH8_RAM_PIPELINE1__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 8,
+        "RAM_PIPELINE": 1
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.18,
+      "memory_kb": 25412,
+      "invariant_file": "baseline/invariants/axis_fifo_inv.sv",
+      "invariant_lines": 16,
+      "assert_statements": 7,
+      "dut_internal_signals": 4,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 8,
+      "dut_signal_names": [
+        "dut.wr_ptr_reg",
+        "dut.wr_ptr_commit_reg",
+        "dut.rd_ptr_reg",
+        "dut.m_axis_tvalid_pipe_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.635,
+        "memory_kb": 32080,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_fifo__DATA_WIDTH8_DEPTH8_RAM_PIPELINE1__safety__smtbmc",
+      "baseline_status": "TIMEOUT",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 8,
+        "RAM_PIPELINE": 1
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 2.158,
+      "memory_kb": 25920,
+      "invariant_file": "baseline/invariants/axis_fifo_inv.sv",
+      "invariant_lines": 18,
+      "assert_statements": 8,
+      "dut_internal_signals": 14,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 18,
+      "dut_signal_names": [
+        "dut.wr_ptr_reg",
+        "dut.wr_ptr_commit_reg",
+        "dut.rd_ptr_reg",
+        "dut.m_axis_tvalid_pipe_reg",
+        "dut.m_axis_pipe_reg[0]",
+        "dut.m_axis_pipe_reg[1]",
+        "dut.mem[0]",
+        "dut.mem[1]",
+        "dut.mem[2]",
+        "dut.mem[3]",
+        "dut.mem[4]",
+        "dut.mem[5]",
+        "dut.mem[6]",
+        "dut.mem[7]"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 20.899,
+        "memory_kb": 57208,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH1__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 1
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.1,
+      "memory_kb": 23920,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 12,
+      "assert_statements": 4,
+      "dut_internal_signals": 2,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 3,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 7.388,
+        "memory_kb": 23984,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH1__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 1
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.278,
+      "memory_kb": 24100,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 39,
+      "assert_statements": 8,
+      "dut_internal_signals": 2,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 6,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 3.169,
+        "memory_kb": 24140,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH1__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 1
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.187,
+      "memory_kb": 24024,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 14,
+      "assert_statements": 5,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 7,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tdata_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.169,
+        "memory_kb": 24116,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH2__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 2
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.917,
+      "memory_kb": 23836,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 12,
+      "assert_statements": 4,
+      "dut_internal_signals": 4,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 5,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.603,
+        "memory_kb": 23836,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH2__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 2
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.947,
+      "memory_kb": 24452,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 39,
+      "assert_statements": 8,
+      "dut_internal_signals": 4,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 8,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.904,
+        "memory_kb": 25752,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH2__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 2
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.104,
+      "memory_kb": 24392,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 14,
+      "assert_statements": 5,
+      "dut_internal_signals": 6,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 10,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tdata_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.m_axis_tdata_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.667,
+        "memory_kb": 24088,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 4
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.961,
+      "memory_kb": 24120,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 12,
+      "assert_statements": 4,
+      "dut_internal_signals": 8,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 9,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.915,
+        "memory_kb": 24172,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 4
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.047,
+      "memory_kb": 24864,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 39,
+      "assert_statements": 8,
+      "dut_internal_signals": 8,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 12,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.074,
+        "memory_kb": 26584,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 4
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.101,
+      "memory_kb": 24552,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 14,
+      "assert_statements": 5,
+      "dut_internal_signals": 12,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 16,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tdata_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.genblk1.m_axis_tdata_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.genblk1.m_axis_tdata_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.genblk1.m_axis_tdata_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.575,
+        "memory_kb": 24532,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 1
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.773,
+      "memory_kb": 23984,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 12,
+      "assert_statements": 4,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 4,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.177,
+        "memory_kb": 23864,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 1
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.829,
+      "memory_kb": 23976,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 40,
+      "assert_statements": 8,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 7,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.565,
+        "memory_kb": 24104,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH1__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 1
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.865,
+      "memory_kb": 24012,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 18,
+      "assert_statements": 7,
+      "dut_internal_signals": 5,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 9,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tdata_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tdata_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.009,
+        "memory_kb": 23988,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH2__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 2
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.157,
+      "memory_kb": 23944,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 12,
+      "assert_statements": 4,
+      "dut_internal_signals": 6,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 7,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.328,
+        "memory_kb": 23944,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH2__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 2
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.886,
+      "memory_kb": 24112,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 40,
+      "assert_statements": 8,
+      "dut_internal_signals": 6,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 10,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.957,
+        "memory_kb": 29892,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH2__safety__smtbmc",
+      "baseline_status": "TIMEOUT",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 2
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.118,
+      "memory_kb": 24160,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 18,
+      "assert_statements": 7,
+      "dut_internal_signals": 10,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 14,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tdata_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tdata_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.temp_m_axis_tdata_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.m_axis_tdata_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.898,
+        "memory_kb": 26056,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 4
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 2.303,
+      "memory_kb": 24244,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 12,
+      "assert_statements": 4,
+      "dut_internal_signals": 12,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 13,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 5.888,
+        "memory_kb": 24460,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 4
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.726,
+      "memory_kb": 24928,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 40,
+      "assert_statements": 8,
+      "dut_internal_signals": 12,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 16,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 3.693,
+        "memory_kb": 37504,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc",
+      "baseline_status": "TIMEOUT",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 4
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.713,
+      "memory_kb": 25056,
+      "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+      "invariant_lines": 18,
+      "assert_statements": 7,
+      "dut_internal_signals": 20,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 24,
+      "dut_signal_names": [
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.temp_m_axis_tdata_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[0].reg_inst.genblk1.m_axis_tdata_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.temp_m_axis_tdata_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[1].reg_inst.genblk1.m_axis_tdata_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.temp_m_axis_tdata_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[2].reg_inst.genblk1.m_axis_tdata_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.temp_m_axis_tvalid_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.temp_m_axis_tdata_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.s_axis_tready_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.m_axis_tvalid_reg",
+        "dut.pipe_reg[3].reg_inst.genblk1.m_axis_tdata_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 6.879,
+        "memory_kb": 33816,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_register__DATA_WIDTH8_REG_TYPE1__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.185,
+      "memory_kb": 23220,
+      "invariant_file": "baseline/invariants/axis_register_inv.sv",
+      "invariant_lines": 3,
+      "assert_statements": 3,
+      "dut_internal_signals": 0,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 1,
+      "dut_signal_names": [],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.671,
+        "memory_kb": 23208,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_register__DATA_WIDTH8_REG_TYPE1__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.204,
+      "memory_kb": 23260,
+      "invariant_file": "baseline/invariants/axis_register_inv.sv",
+      "invariant_lines": 7,
+      "assert_statements": 5,
+      "dut_internal_signals": 0,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 4,
+      "dut_signal_names": [],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.264,
+        "memory_kb": 23216,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_register__DATA_WIDTH8_REG_TYPE1__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.307,
+      "memory_kb": 23456,
+      "invariant_file": "baseline/invariants/axis_register_inv.sv",
+      "invariant_lines": 5,
+      "assert_statements": 5,
+      "dut_internal_signals": 0,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 4,
+      "dut_signal_names": [],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.658,
+        "memory_kb": 23964,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_register__DATA_WIDTH8_REG_TYPE2__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.236,
+      "memory_kb": 22556,
+      "invariant_file": "baseline/invariants/axis_register_inv.sv",
+      "invariant_lines": 3,
+      "assert_statements": 3,
+      "dut_internal_signals": 1,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 2,
+      "dut_signal_names": [
+        "dut.genblk1.temp_m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.493,
+        "memory_kb": 22712,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_register__DATA_WIDTH8_REG_TYPE2__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.019,
+      "memory_kb": 22744,
+      "invariant_file": "baseline/invariants/axis_register_inv.sv",
+      "invariant_lines": 8,
+      "assert_statements": 6,
+      "dut_internal_signals": 1,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 5,
+      "dut_signal_names": [
+        "dut.genblk1.temp_m_axis_tvalid_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.84,
+        "memory_kb": 25224,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_register__DATA_WIDTH8_REG_TYPE2__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.106,
+      "memory_kb": 22884,
+      "invariant_file": "baseline/invariants/axis_register_inv.sv",
+      "invariant_lines": 7,
+      "assert_statements": 7,
+      "dut_internal_signals": 2,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 6,
+      "dut_signal_names": [
+        "dut.genblk1.temp_m_axis_tvalid_reg",
+        "dut.genblk1.temp_m_axis_tdata_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.383,
+        "memory_kb": 23788,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH2__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 2
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.911,
+      "memory_kb": 23048,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 4,
+      "assert_statements": 4,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 4,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.509,
+        "memory_kb": 23024,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH2__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 2
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.076,
+      "memory_kb": 22940,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 10,
+      "assert_statements": 8,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 7,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.179,
+        "memory_kb": 24288,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH2__out_stable__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 2
+      },
+      "property": "out_stable",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.813,
+      "memory_kb": 23080,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 7,
+      "assert_statements": 5,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 2,
+      "total_internal_signals": 5,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg"
+      ],
+      "monitor_signal_names": [
+        "prev_out_stall",
+        "prev_out_data"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.989,
+        "memory_kb": 22964,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH2__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 2
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.845,
+      "memory_kb": 23156,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 12,
+      "assert_statements": 7,
+      "dut_internal_signals": 5,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 9,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg",
+        "dut.data_reg[0]",
+        "dut.data_reg[1]"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 3.072,
+        "memory_kb": 25848,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH4__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 4
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.985,
+      "memory_kb": 22672,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 4,
+      "assert_statements": 4,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 4,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.423,
+        "memory_kb": 22644,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH4__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 4
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.957,
+      "memory_kb": 22680,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 10,
+      "assert_statements": 8,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 7,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.04,
+        "memory_kb": 30552,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH4__out_stable__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 4
+      },
+      "property": "out_stable",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.961,
+      "memory_kb": 22644,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 7,
+      "assert_statements": 5,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 2,
+      "total_internal_signals": 5,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg"
+      ],
+      "monitor_signal_names": [
+        "prev_out_stall",
+        "prev_out_data"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.514,
+        "memory_kb": 27964,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH4__safety__smtbmc",
+      "baseline_status": "TIMEOUT",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 4
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.058,
+      "memory_kb": 23004,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 12,
+      "assert_statements": 7,
+      "dut_internal_signals": 7,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 11,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg",
+        "dut.data_reg[0]",
+        "dut.data_reg[1]",
+        "dut.data_reg[2]",
+        "dut.data_reg[3]"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 3.685,
+        "memory_kb": 31644,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH8__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 8
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.983,
+      "memory_kb": 23004,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 4,
+      "assert_statements": 4,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 4,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.469,
+        "memory_kb": 23044,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH8__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 8
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.389,
+      "memory_kb": 23036,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 10,
+      "assert_statements": 8,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 7,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.305,
+        "memory_kb": 27684,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH8__out_stable__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 8
+      },
+      "property": "out_stable",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.024,
+      "memory_kb": 22960,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 7,
+      "assert_statements": 5,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 2,
+      "total_internal_signals": 5,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg"
+      ],
+      "monitor_signal_names": [
+        "prev_out_stall",
+        "prev_out_data"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.733,
+        "memory_kb": 25604,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH8__safety__smtbmc",
+      "baseline_status": "TIMEOUT",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 8
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.313,
+      "memory_kb": 23584,
+      "invariant_file": "baseline/invariants/axis_srl_fifo_inv.sv",
+      "invariant_lines": 12,
+      "assert_statements": 7,
+      "dut_internal_signals": 11,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 15,
+      "dut_signal_names": [
+        "dut.ptr_reg",
+        "dut.full_reg",
+        "dut.empty_reg",
+        "dut.data_reg[0]",
+        "dut.data_reg[1]",
+        "dut.data_reg[2]",
+        "dut.data_reg[3]",
+        "dut.data_reg[4]",
+        "dut.data_reg[5]",
+        "dut.data_reg[6]",
+        "dut.data_reg[7]"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": true,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 5.764,
+        "memory_kb": 47852,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "skidbuffer",
+      "params": {
+        "DW": 8,
+        "OPT_OUTREG": 0,
+        "OPT_LOWPOWER": 0
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.91,
+      "memory_kb": 22516,
+      "invariant_file": "baseline/invariants/skidbuffer_inv.sv",
+      "invariant_lines": 1,
+      "assert_statements": 1,
+      "dut_internal_signals": 0,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 1,
+      "dut_signal_names": [],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.151,
+        "memory_kb": 22696,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "skidbuffer",
+      "params": {
+        "DW": 8,
+        "OPT_OUTREG": 0,
+        "OPT_LOWPOWER": 0
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.818,
+      "memory_kb": 22648,
+      "invariant_file": "baseline/invariants/skidbuffer_inv.sv",
+      "invariant_lines": 6,
+      "assert_statements": 4,
+      "dut_internal_signals": 1,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 5,
+      "dut_signal_names": [
+        "dut.LOGIC.r_valid"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.616,
+        "memory_kb": 23020,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "skidbuffer",
+      "params": {
+        "DW": 8,
+        "OPT_OUTREG": 0,
+        "OPT_LOWPOWER": 0
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 1.053,
+      "memory_kb": 22712,
+      "invariant_file": "baseline/invariants/skidbuffer_inv.sv",
+      "invariant_lines": 4,
+      "assert_statements": 4,
+      "dut_internal_signals": 2,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 6,
+      "dut_signal_names": [
+        "dut.LOGIC.r_valid",
+        "dut.LOGIC.r_data"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.274,
+        "memory_kb": 23076,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "skidbuffer__DW8_OPT_OUTREG1_OPT_LOWPOWER0__accept__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "skidbuffer",
+      "params": {
+        "DW": 8,
+        "OPT_OUTREG": 1,
+        "OPT_LOWPOWER": 0
+      },
+      "property": "accept",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.847,
+      "memory_kb": 22300,
+      "invariant_file": "baseline/invariants/skidbuffer_inv.sv",
+      "invariant_lines": 2,
+      "assert_statements": 2,
+      "dut_internal_signals": 2,
+      "monitor_internal_signals": 1,
+      "total_internal_signals": 3,
+      "dut_signal_names": [
+        "dut.LOGIC.r_valid",
+        "dut.LOGIC.REG_OUTPUT.ro_valid"
+      ],
+      "monitor_signal_names": [
+        "acc_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.282,
+        "memory_kb": 22324,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "skidbuffer__DW8_OPT_OUTREG1_OPT_LOWPOWER0__latency__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "skidbuffer",
+      "params": {
+        "DW": 8,
+        "OPT_OUTREG": 1,
+        "OPT_LOWPOWER": 0
+      },
+      "property": "latency",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.95,
+      "memory_kb": 22360,
+      "invariant_file": "baseline/invariants/skidbuffer_inv.sv",
+      "invariant_lines": 7,
+      "assert_statements": 5,
+      "dut_internal_signals": 2,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 6,
+      "dut_signal_names": [
+        "dut.LOGIC.r_valid",
+        "dut.LOGIC.REG_OUTPUT.ro_valid"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "lat_cnt"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 1.384,
+        "memory_kb": 24564,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    },
+    {
+      "baseline_job_id": "skidbuffer__DW8_OPT_OUTREG1_OPT_LOWPOWER0__safety__smtbmc",
+      "baseline_status": "INDUCTION_FAILED",
+      "block": "skidbuffer",
+      "params": {
+        "DW": 8,
+        "OPT_OUTREG": 1,
+        "OPT_LOWPOWER": 0
+      },
+      "property": "safety",
+      "status": "PASS",
+      "k_needed": 1,
+      "time_sec": 0.793,
+      "memory_kb": 22604,
+      "invariant_file": "baseline/invariants/skidbuffer_inv.sv",
+      "invariant_lines": 6,
+      "assert_statements": 6,
+      "dut_internal_signals": 3,
+      "monitor_internal_signals": 4,
+      "total_internal_signals": 7,
+      "dut_signal_names": [
+        "dut.LOGIC.r_valid",
+        "dut.LOGIC.r_data",
+        "dut.LOGIC.REG_OUTPUT.ro_valid"
+      ],
+      "monitor_signal_names": [
+        "occ",
+        "tr_state",
+        "tr_pos",
+        "magic_val"
+      ],
+      "param_dependent": false,
+      "same_text_across_depths": {
+        "depth": 20,
+        "status": "PASS",
+        "time_sec": 2.104,
+        "memory_kb": 25888,
+        "depth_reached": 19,
+        "same_invariant_text": true
+      }
+    }
+  ]
+}

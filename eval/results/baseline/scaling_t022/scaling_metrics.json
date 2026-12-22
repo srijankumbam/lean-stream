@@ -1,0 +1,407 @@
+{
+  "ticket": "T-022",
+  "total": 20,
+  "timeout_sec": 60,
+  "k1_counts": {
+    "PASS": 19,
+    "TIMEOUT": 1
+  },
+  "baseline_depth_counts": {
+    "PASS": 18,
+    "TIMEOUT": 2
+  },
+  "jobs": [
+    {
+      "job_id": "axis_fifo__DATA_WIDTH8_DEPTH16_RAM_PIPELINE1__accept__smtbmc__scaling_strengthened",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 16,
+        "RAM_PIPELINE": 1
+      },
+      "property": "accept",
+      "invariant_lines": 3,
+      "param_dependent": false,
+      "dut_internal_signals": 3,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.678,
+      "k1_memory_kb": 25208,
+      "baseline_sby_depth": 27,
+      "bd_status": "PASS",
+      "bd_time_sec": 1.144,
+      "bd_memory_kb": 42356
+    },
+    {
+      "job_id": "axis_fifo__DATA_WIDTH8_DEPTH16_RAM_PIPELINE1__latency__smtbmc__scaling_strengthened",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 16,
+        "RAM_PIPELINE": 1
+      },
+      "property": "latency",
+      "invariant_lines": 16,
+      "param_dependent": false,
+      "dut_internal_signals": 4,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.674,
+      "k1_memory_kb": 25412,
+      "baseline_sby_depth": 27,
+      "bd_status": "PASS",
+      "bd_time_sec": 3.257,
+      "bd_memory_kb": 79332
+    },
+    {
+      "job_id": "axis_fifo__DATA_WIDTH8_DEPTH16_RAM_PIPELINE1__safety__smtbmc__scaling_strengthened",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 16,
+        "RAM_PIPELINE": 1
+      },
+      "property": "safety",
+      "invariant_lines": 18,
+      "param_dependent": true,
+      "dut_internal_signals": 22,
+      "k1_status": "PASS",
+      "k1_time_sec": 15.508,
+      "k1_memory_kb": 26180,
+      "baseline_sby_depth": 27,
+      "bd_status": "TIMEOUT",
+      "bd_time_sec": 60.057,
+      "bd_memory_kb": 26116
+    },
+    {
+      "job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH16__out_stable__smtbmc__scaling_strengthened",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 16
+      },
+      "property": "out_stable",
+      "invariant_lines": 7,
+      "param_dependent": false,
+      "dut_internal_signals": 3,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.655,
+      "k1_memory_kb": 23208,
+      "baseline_sby_depth": 25,
+      "bd_status": "PASS",
+      "bd_time_sec": 1.591,
+      "bd_memory_kb": 44416
+    },
+    {
+      "job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH16__accept__smtbmc__scaling_strengthened",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 16
+      },
+      "property": "accept",
+      "invariant_lines": 4,
+      "param_dependent": false,
+      "dut_internal_signals": 3,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.724,
+      "k1_memory_kb": 23204,
+      "baseline_sby_depth": 25,
+      "bd_status": "PASS",
+      "bd_time_sec": 1.129,
+      "bd_memory_kb": 36268
+    },
+    {
+      "job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH16__latency__smtbmc__scaling_strengthened",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 16
+      },
+      "property": "latency",
+      "invariant_lines": 10,
+      "param_dependent": false,
+      "dut_internal_signals": 3,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.695,
+      "k1_memory_kb": 23196,
+      "baseline_sby_depth": 25,
+      "bd_status": "PASS",
+      "bd_time_sec": 1.488,
+      "bd_memory_kb": 68744
+    },
+    {
+      "job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH16__safety__smtbmc__scaling_strengthened",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 16
+      },
+      "property": "safety",
+      "invariant_lines": 12,
+      "param_dependent": true,
+      "dut_internal_signals": 19,
+      "k1_status": "PASS",
+      "k1_time_sec": 1.307,
+      "k1_memory_kb": 23748,
+      "baseline_sby_depth": 25,
+      "bd_status": "PASS",
+      "bd_time_sec": 16.125,
+      "bd_memory_kb": 72884
+    },
+    {
+      "job_id": "axis_fifo__DATA_WIDTH8_DEPTH32_RAM_PIPELINE1__accept__smtbmc__scaling_strengthened",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 32,
+        "RAM_PIPELINE": 1
+      },
+      "property": "accept",
+      "invariant_lines": 3,
+      "param_dependent": false,
+      "dut_internal_signals": 3,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.999,
+      "k1_memory_kb": 25120,
+      "baseline_sby_depth": 43,
+      "bd_status": "PASS",
+      "bd_time_sec": 4.31,
+      "bd_memory_kb": 101808
+    },
+    {
+      "job_id": "axis_fifo__DATA_WIDTH8_DEPTH32_RAM_PIPELINE1__latency__smtbmc__scaling_strengthened",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 32,
+        "RAM_PIPELINE": 1
+      },
+      "property": "latency",
+      "invariant_lines": 16,
+      "param_dependent": false,
+      "dut_internal_signals": 4,
+      "k1_status": "PASS",
+      "k1_time_sec": 1.305,
+      "k1_memory_kb": 25204,
+      "baseline_sby_depth": 43,
+      "bd_status": "PASS",
+      "bd_time_sec": 12.801,
+      "bd_memory_kb": 177652
+    },
+    {
+      "job_id": "axis_fifo__DATA_WIDTH8_DEPTH32_RAM_PIPELINE1__safety__smtbmc__scaling_strengthened",
+      "block": "axis_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 32,
+        "RAM_PIPELINE": 1
+      },
+      "property": "safety",
+      "invariant_lines": 18,
+      "param_dependent": true,
+      "dut_internal_signals": 38,
+      "k1_status": "TIMEOUT",
+      "k1_time_sec": 60.046,
+      "k1_memory_kb": 27820,
+      "baseline_sby_depth": 43,
+      "bd_status": "TIMEOUT",
+      "bd_time_sec": 60.035,
+      "bd_memory_kb": 69112
+    },
+    {
+      "job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH32__out_stable__smtbmc__scaling_strengthened",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 32
+      },
+      "property": "out_stable",
+      "invariant_lines": 7,
+      "param_dependent": false,
+      "dut_internal_signals": 3,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.626,
+      "k1_memory_kb": 23428,
+      "baseline_sby_depth": 41,
+      "bd_status": "PASS",
+      "bd_time_sec": 3.797,
+      "bd_memory_kb": 127648
+    },
+    {
+      "job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH32__accept__smtbmc__scaling_strengthened",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 32
+      },
+      "property": "accept",
+      "invariant_lines": 4,
+      "param_dependent": false,
+      "dut_internal_signals": 3,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.621,
+      "k1_memory_kb": 23464,
+      "baseline_sby_depth": 41,
+      "bd_status": "PASS",
+      "bd_time_sec": 1.394,
+      "bd_memory_kb": 79180
+    },
+    {
+      "job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH32__latency__smtbmc__scaling_strengthened",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 32
+      },
+      "property": "latency",
+      "invariant_lines": 10,
+      "param_dependent": false,
+      "dut_internal_signals": 3,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.699,
+      "k1_memory_kb": 23692,
+      "baseline_sby_depth": 41,
+      "bd_status": "PASS",
+      "bd_time_sec": 3.307,
+      "bd_memory_kb": 171196
+    },
+    {
+      "job_id": "axis_srl_fifo__DATA_WIDTH8_DEPTH32__safety__smtbmc__scaling_strengthened",
+      "block": "axis_srl_fifo",
+      "params": {
+        "DATA_WIDTH": 8,
+        "DEPTH": 32
+      },
+      "property": "safety",
+      "invariant_lines": 12,
+      "param_dependent": true,
+      "dut_internal_signals": 35,
+      "k1_status": "PASS",
+      "k1_time_sec": 2.025,
+      "k1_memory_kb": 24660,
+      "baseline_sby_depth": 41,
+      "bd_status": "PASS",
+      "bd_time_sec": 54.899,
+      "bd_memory_kb": 204448
+    },
+    {
+      "job_id": "axis_pipeline_register__DATA_WIDTH8_LENGTH8_REG_TYPE1__accept__smtbmc__scaling_strengthened",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 8
+      },
+      "property": "accept",
+      "invariant_lines": 12,
+      "param_dependent": true,
+      "dut_internal_signals": 16,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.728,
+      "k1_memory_kb": 24860,
+      "baseline_sby_depth": 24,
+      "bd_status": "PASS",
+      "bd_time_sec": 1.816,
+      "bd_memory_kb": 25160
+    },
+    {
+      "job_id": "axis_pipeline_register__DATA_WIDTH8_LENGTH8_REG_TYPE1__latency__smtbmc__scaling_strengthened",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 8
+      },
+      "property": "latency",
+      "invariant_lines": 39,
+      "param_dependent": true,
+      "dut_internal_signals": 16,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.937,
+      "k1_memory_kb": 25940,
+      "baseline_sby_depth": 24,
+      "bd_status": "PASS",
+      "bd_time_sec": 3.097,
+      "bd_memory_kb": 67096
+    },
+    {
+      "job_id": "axis_pipeline_register__DATA_WIDTH8_LENGTH8_REG_TYPE1__safety__smtbmc__scaling_strengthened",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 1,
+        "LENGTH": 8
+      },
+      "property": "safety",
+      "invariant_lines": 14,
+      "param_dependent": true,
+      "dut_internal_signals": 24,
+      "k1_status": "PASS",
+      "k1_time_sec": 1.051,
+      "k1_memory_kb": 25520,
+      "baseline_sby_depth": 24,
+      "bd_status": "PASS",
+      "bd_time_sec": 4.368,
+      "bd_memory_kb": 36784
+    },
+    {
+      "job_id": "axis_pipeline_register__DATA_WIDTH8_LENGTH8_REG_TYPE2__accept__smtbmc__scaling_strengthened",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 8
+      },
+      "property": "accept",
+      "invariant_lines": 12,
+      "param_dependent": true,
+      "dut_internal_signals": 24,
+      "k1_status": "PASS",
+      "k1_time_sec": 0.769,
+      "k1_memory_kb": 25280,
+      "baseline_sby_depth": 25,
+      "bd_status": "PASS",
+      "bd_time_sec": 1.872,
+      "bd_memory_kb": 30464
+    },
+    {
+      "job_id": "axis_pipeline_register__DATA_WIDTH8_LENGTH8_REG_TYPE2__latency__smtbmc__scaling_strengthened",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 8
+      },
+      "property": "latency",
+      "invariant_lines": 40,
+      "param_dependent": true,
+      "dut_internal_signals": 24,
+      "k1_status": "PASS",
+      "k1_time_sec": 1.94,
+      "k1_memory_kb": 26616,
+      "baseline_sby_depth": 25,
+      "bd_status": "PASS",
+      "bd_time_sec": 10.626,
+      "bd_memory_kb": 66480
+    },
+    {
+      "job_id": "axis_pipeline_register__DATA_WIDTH8_LENGTH8_REG_TYPE2__safety__smtbmc__scaling_strengthened",
+      "block": "axis_pipeline_register",
+      "params": {
+        "DATA_WIDTH": 8,
+        "REG_TYPE": 2,
+        "LENGTH": 8
+      },
+      "property": "safety",
+      "invariant_lines": 18,
+      "param_dependent": true,
+      "dut_internal_signals": 40,
+      "k1_status": "PASS",
+      "k1_time_sec": 1.614,
+      "k1_memory_kb": 25948,
+      "baseline_sby_depth": 25,
+      "bd_status": "PASS",
+      "bd_time_sec": 17.305,
+      "bd_memory_kb": 60048
+    }
+  ]
+}

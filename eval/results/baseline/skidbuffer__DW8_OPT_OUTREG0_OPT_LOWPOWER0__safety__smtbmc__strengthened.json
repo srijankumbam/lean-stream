@@ -1,0 +1,86 @@
+{
+  "job_id": "skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__strengthened",
+  "baseline_job_id": "skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc",
+  "baseline_status": "INDUCTION_FAILED",
+  "strengthened": true,
+  "config": {
+    "block": "skidbuffer",
+    "params": {
+      "DW": 8,
+      "OPT_OUTREG": 0,
+      "OPT_LOWPOWER": 0
+    },
+    "contract_bounds": {
+      "cap": 1,
+      "lat": 0,
+      "acc": 1
+    },
+    "property": "safety",
+    "engine": "smtbmc",
+    "smt_solver": "bitwuzla",
+    "sby_depth": 1,
+    "timeout_sec": 60,
+    "baseline_sby_depth": 20
+  },
+  "status": "PASS",
+  "time_sec": 1.053,
+  "memory_kb": 22712,
+  "depth_reached": 0,
+  "k_needed": 1,
+  "strengthening_invariants_needed": false,
+  "strengthening_invariants_used": true,
+  "invariant_metrics": {
+    "invariant_file": "baseline/invariants/skidbuffer_inv.sv",
+    "invariant_lines": 4,
+    "assert_statements": 4,
+    "dut_internal_signals": 2,
+    "monitor_internal_signals": 4,
+    "total_internal_signals": 6,
+    "dut_signal_names": [
+      "dut.LOGIC.r_valid",
+      "dut.LOGIC.r_data"
+    ],
+    "monitor_signal_names": [
+      "occ",
+      "tr_state",
+      "tr_pos",
+      "magic_val"
+    ],
+    "param_dependent": false,
+    "same_text_across_depths": {
+      "depth": 20,
+      "status": "PASS",
+      "time_sec": 2.274,
+      "memory_kb": 23076,
+      "depth_reached": 19,
+      "same_invariant_text": true
+    }
+  },
+  "sby_status_raw": "PASS (rc=0)",
+  "sby_returncode": 0,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "UC Berkeley, ABC 1.01 (compiled Dec 17 2026 06:32:36)"
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121492
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T16:36:53.460144+00:00",
+  "log_tail": "SBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] engine_0.induction: ##   0:00:00  Trying induction in step 1..\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] engine_0.induction: ##   0:00:00  Trying induction in step 0..\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] engine_0.basecase: finished (returncode=0)\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] engine_0.basecase: Status returned by engine for basecase: pass\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] engine_0.induction: ##   0:00:00  Temporal induction successful.\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] engine_0.induction: ##   0:00:00  Status: passed\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] engine_0.induction: finished (returncode=0)\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] engine_0.induction: Status returned by engine for induction: pass\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] summary: engine_0 (smtbmc bitwuzla) returned pass for basecase\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] summary: engine_0 (smtbmc bitwuzla) returned pass for induction\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] summary: engine_0 did not produce any traces\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] summary: successful proof by k-induction.\nSBY 11:36:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/skidbuffer__DW8_OPT_OUTREG0_OPT_LOWPOWER0__safety__smtbmc__k1/work] DONE (PASS, rc=0)"
+}

@@ -1,0 +1,57 @@
+{
+  "job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr",
+  "config": {
+    "block": "axis_pipeline_register",
+    "params": {
+      "DATA_WIDTH": 8,
+      "REG_TYPE": 2,
+      "LENGTH": 4
+    },
+    "contract_bounds": {
+      "cap": 8,
+      "lat": 7,
+      "acc": 4
+    },
+    "property": "safety",
+    "engine": "abc_pdr",
+    "smt_solver": null,
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "TIMEOUT",
+  "time_sec": 60.029,
+  "memory_kb": null,
+  "depth_reached": 22,
+  "strengthening_invariants_needed": null,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": null,
+  "sby_returncode": -15,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "======== ABC command line \"version\""
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121492
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T01:19:46.863680+00:00",
+  "log_tail": "SBY 20:19:43 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 6 : 0 1 1 80 294 3366 6000 ~4025                                         9    50      6.16 sec  T/O =  0  PRV =  6\nSBY 20:19:43 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 6 : 0 1 1 81 298 3379 6023 ~4025                                         9    52      6.22 sec  T/O =  0  PRV =  6\nSBY 20:19:45 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 7 : 0 1 1 81 298 3061 4119 1519 ~4390                                    0    52      7.54 sec  T/O =  0  PRV =  6\nSBY 20:19:45 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4125 1052 527 ~4390                               10    71      8.22 sec  T/O =  0  PRV =  6\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4130 1082 558 ~4390                                8    71      8.31 sec  T/O =  0  PRV =  6\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4136 1112 589 ~4390                                8    71      8.40 sec  T/O =  0  PRV =  6\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4141 1139 625 ~4390                                9    71      8.50 sec  T/O =  0  PRV =  6\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4146 1168 657 ~4390                                9    71      8.58 sec  T/O =  0  PRV =  6\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4151 1197 690 ~4390                               10    71      8.67 sec  T/O =  0  PRV =  6\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4156 1226 725 ~4390                               10    71      8.76 sec  T/O =  0  PRV =  6\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4163 1255 755 ~4390                                8    71      8.85 sec  T/O =  0  PRV =  6\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4169 1284 787 ~4390                                9    71      8.93 sec  T/O =  0  PRV =  6\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: 8 : 0 1 1 81 298 3061 4177 1313 817 ~4390                               10    72      9.02 sec  T/O =  0  PRV =  6\nSBY ---- Keyboard interrupt or external termination signal ----\nSBY 20:19:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr/work] engine_0: terminating process",
+  "superseded": true,
+  "superseded_by": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__abc_pdr.json",
+  "superseded_reason": "T-011 pre-fix TIMEOUT (memory_kb=null, yosys_abc truncated); refreshed in T-017"
+}

@@ -1,0 +1,54 @@
+{
+  "job_id": "axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3",
+  "config": {
+    "block": "axis_fifo",
+    "params": {
+      "DATA_WIDTH": 8,
+      "DEPTH": 4,
+      "RAM_PIPELINE": 1
+    },
+    "contract_bounds": {
+      "cap": 6,
+      "lat": 5,
+      "acc": 1
+    },
+    "property": "accept",
+    "engine": "ric3",
+    "smt_solver": null,
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "PASS",
+  "time_sec": 0.68,
+  "memory_kb": 26352,
+  "depth_reached": null,
+  "strengthening_invariants_needed": false,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": "PASS (rc=0)",
+  "sby_returncode": 0,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "======== ABC command line \"version\""
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121492
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T01:12:09.549662+00:00",
+  "log_tail": "SBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] aig: Warning: Treating undriven bit axis_fifo_prop.\\s_axis_tdata [5] like $anyseq.\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] aig: Warning: Treating undriven bit axis_fifo_prop.\\s_axis_tdata [6] like $anyseq.\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] aig: Warning: Treating undriven bit axis_fifo_prop.\\s_axis_tdata [7] like $anyseq.\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] aig: Warning: Treating undriven bit axis_fifo_prop.\\s_axis_tvalid like $anyseq.\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] aig: Warning: Treating undriven bit axis_fifo_prop.\\m_axis_tready like $anyseq.\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] aig: Warning: Treating a total of 11 undriven bits in axis_fifo_prop like $anyseq.\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] aig: finished (returncode=0)\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] engine_0: starting process \"cd /mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work; rIC3 --witness model/design_aiger.aig\"\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] engine_0: finished (returncode=20)\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] engine_0: Status returned by engine: PASS\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] summary: engine_0 (aiger rIC3) returned PASS\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] summary: engine_0 did not produce any traces\nSBY 20:12:09 [/mnt/c/dev/lean-stream/baseline/runs/axis_fifo__DATA_WIDTH8_DEPTH4_RAM_PIPELINE1__accept__ric3/work] DONE (PASS, rc=0)"
+}

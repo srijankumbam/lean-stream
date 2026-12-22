@@ -1,0 +1,92 @@
+{
+  "job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__strengthened",
+  "baseline_job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc",
+  "baseline_status": "INDUCTION_FAILED",
+  "strengthened": true,
+  "config": {
+    "block": "axis_pipeline_register",
+    "params": {
+      "DATA_WIDTH": 8,
+      "REG_TYPE": 1,
+      "LENGTH": 4
+    },
+    "contract_bounds": {
+      "cap": 4,
+      "lat": 6,
+      "acc": 4
+    },
+    "property": "latency",
+    "engine": "smtbmc",
+    "smt_solver": "bitwuzla",
+    "sby_depth": 1,
+    "timeout_sec": 60,
+    "baseline_sby_depth": 20
+  },
+  "status": "PASS",
+  "time_sec": 1.047,
+  "memory_kb": 24864,
+  "depth_reached": 0,
+  "k_needed": 1,
+  "strengthening_invariants_needed": false,
+  "strengthening_invariants_used": true,
+  "invariant_metrics": {
+    "invariant_file": "baseline/invariants/axis_pipeline_register_inv.sv",
+    "invariant_lines": 39,
+    "assert_statements": 8,
+    "dut_internal_signals": 8,
+    "monitor_internal_signals": 4,
+    "total_internal_signals": 12,
+    "dut_signal_names": [
+      "dut.pipe_reg[0].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+      "dut.pipe_reg[0].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+      "dut.pipe_reg[1].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+      "dut.pipe_reg[1].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+      "dut.pipe_reg[2].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+      "dut.pipe_reg[2].reg_inst.genblk1.genblk1.m_axis_tvalid_reg",
+      "dut.pipe_reg[3].reg_inst.genblk1.genblk1.s_axis_tready_reg",
+      "dut.pipe_reg[3].reg_inst.genblk1.genblk1.m_axis_tvalid_reg"
+    ],
+    "monitor_signal_names": [
+      "occ",
+      "tr_state",
+      "tr_pos",
+      "lat_cnt"
+    ],
+    "param_dependent": true,
+    "same_text_across_depths": {
+      "depth": 20,
+      "status": "PASS",
+      "time_sec": 2.074,
+      "memory_kb": 26584,
+      "depth_reached": 19,
+      "same_invariant_text": true
+    }
+  },
+  "sby_status_raw": "PASS (rc=0)",
+  "sby_returncode": 0,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "UC Berkeley, ABC 1.01 (compiled Dec 17 2026 06:32:36)"
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121492
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T16:34:53.089448+00:00",
+  "log_tail": "SBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] engine_0.induction: ##   0:00:00  Trying induction in step 1..\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] engine_0.basecase: finished (returncode=0)\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] engine_0.basecase: Status returned by engine for basecase: pass\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] engine_0.induction: ##   0:00:00  Trying induction in step 0..\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] engine_0.induction: ##   0:00:00  Temporal induction successful.\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] engine_0.induction: ##   0:00:00  Status: passed\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] engine_0.induction: finished (returncode=0)\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] engine_0.induction: Status returned by engine for induction: pass\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] summary: engine_0 (smtbmc bitwuzla) returned pass for basecase\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] summary: engine_0 (smtbmc bitwuzla) returned pass for induction\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] summary: engine_0 did not produce any traces\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] summary: successful proof by k-induction.\nSBY 11:34:50 [/mnt/c/dev/lean-stream/baseline/runs_strengthened/axis_pipeline_register__DATA_WIDTH8_REG_TYPE1_LENGTH4__latency__smtbmc__k1/work] DONE (PASS, rc=0)"
+}

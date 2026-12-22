@@ -1,0 +1,361 @@
+{
+  "yosys_version": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+  "verilator_version": "Verilator 5.055 devel rev v5.054-650-g33beccb5b (mod)",
+  "pinned_commit": "c398e4394d52d8988ea1affd458c552452e78129",
+  "runs": [
+    {
+      "instance": "Credit4",
+      "block": "bsg_ready_to_credit_flow_converter",
+      "parameters": {
+        "decimation_p": 1,
+        "credit_initial_p": 4,
+        "credit_max_val_p": 4
+      },
+      "mode": "axi-legal",
+      "stimulus_seed": 6010,
+      "verilator_seed": 1,
+      "x_initial": "unique",
+      "x_assign": "unique",
+      "rand_reset": 2,
+      "cycles": 10000,
+      "comparisons": 20000,
+      "reset_end_cycle": 2,
+      "zero_rtl_mismatched_cycles": 1,
+      "zero_lean_mismatched_cycles": 1,
+      "post_reset_mismatched_cycles": 0,
+      "post_reset_active_mismatched_cycles": 0,
+      "port_mismatches": {
+        "ready_and_o": 1,
+        "v_o": 0
+      },
+      "post_reset_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "post_reset_active_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "first_mismatch": [
+        {
+          "cycle": 0,
+          "inputs": {
+            "reset_i": 1,
+            "v_i": 0,
+            "credit_i": 0
+          },
+          "zero_rtl": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "zero_lean": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "unique_rtl": {
+            "ready_and_o": 1,
+            "v_o": 0
+          }
+        }
+      ],
+      "first_post_reset_mismatch": null,
+      "first_post_reset_active_mismatch": null,
+      "baseline_stimulus": "translator/v1/Credit4/axi-legal.stimulus.txt"
+    },
+    {
+      "instance": "Credit4",
+      "block": "bsg_ready_to_credit_flow_converter",
+      "parameters": {
+        "decimation_p": 1,
+        "credit_initial_p": 4,
+        "credit_max_val_p": 4
+      },
+      "mode": "axi-legal",
+      "stimulus_seed": 6010,
+      "verilator_seed": 2,
+      "x_initial": "unique",
+      "x_assign": "unique",
+      "rand_reset": 2,
+      "cycles": 10000,
+      "comparisons": 20000,
+      "reset_end_cycle": 2,
+      "zero_rtl_mismatched_cycles": 1,
+      "zero_lean_mismatched_cycles": 1,
+      "post_reset_mismatched_cycles": 0,
+      "post_reset_active_mismatched_cycles": 0,
+      "port_mismatches": {
+        "ready_and_o": 1,
+        "v_o": 0
+      },
+      "post_reset_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "post_reset_active_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "first_mismatch": [
+        {
+          "cycle": 0,
+          "inputs": {
+            "reset_i": 1,
+            "v_i": 0,
+            "credit_i": 0
+          },
+          "zero_rtl": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "zero_lean": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "unique_rtl": {
+            "ready_and_o": 1,
+            "v_o": 0
+          }
+        }
+      ],
+      "first_post_reset_mismatch": null,
+      "first_post_reset_active_mismatch": null,
+      "baseline_stimulus": "translator/v1/Credit4/axi-legal.stimulus.txt"
+    },
+    {
+      "instance": "Credit4",
+      "block": "bsg_ready_to_credit_flow_converter",
+      "parameters": {
+        "decimation_p": 1,
+        "credit_initial_p": 4,
+        "credit_max_val_p": 4
+      },
+      "mode": "axi-legal",
+      "stimulus_seed": 6010,
+      "verilator_seed": 3,
+      "x_initial": "unique",
+      "x_assign": "unique",
+      "rand_reset": 2,
+      "cycles": 10000,
+      "comparisons": 20000,
+      "reset_end_cycle": 2,
+      "zero_rtl_mismatched_cycles": 1,
+      "zero_lean_mismatched_cycles": 1,
+      "post_reset_mismatched_cycles": 0,
+      "post_reset_active_mismatched_cycles": 0,
+      "port_mismatches": {
+        "ready_and_o": 1,
+        "v_o": 0
+      },
+      "post_reset_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "post_reset_active_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "first_mismatch": [
+        {
+          "cycle": 0,
+          "inputs": {
+            "reset_i": 1,
+            "v_i": 0,
+            "credit_i": 0
+          },
+          "zero_rtl": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "zero_lean": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "unique_rtl": {
+            "ready_and_o": 1,
+            "v_o": 0
+          }
+        }
+      ],
+      "first_post_reset_mismatch": null,
+      "first_post_reset_active_mismatch": null,
+      "baseline_stimulus": "translator/v1/Credit4/axi-legal.stimulus.txt"
+    },
+    {
+      "instance": "Credit4",
+      "block": "bsg_ready_to_credit_flow_converter",
+      "parameters": {
+        "decimation_p": 1,
+        "credit_initial_p": 4,
+        "credit_max_val_p": 4
+      },
+      "mode": "unconstrained",
+      "stimulus_seed": 6010,
+      "verilator_seed": 1,
+      "x_initial": "unique",
+      "x_assign": "unique",
+      "rand_reset": 2,
+      "cycles": 10000,
+      "comparisons": 20000,
+      "reset_end_cycle": 2,
+      "zero_rtl_mismatched_cycles": 1,
+      "zero_lean_mismatched_cycles": 1,
+      "post_reset_mismatched_cycles": 0,
+      "post_reset_active_mismatched_cycles": 0,
+      "port_mismatches": {
+        "ready_and_o": 1,
+        "v_o": 1
+      },
+      "post_reset_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "post_reset_active_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "first_mismatch": [
+        {
+          "cycle": 0,
+          "inputs": {
+            "reset_i": 1,
+            "v_i": 1,
+            "credit_i": 0
+          },
+          "zero_rtl": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "zero_lean": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "unique_rtl": {
+            "ready_and_o": 1,
+            "v_o": 1
+          }
+        }
+      ],
+      "first_post_reset_mismatch": null,
+      "first_post_reset_active_mismatch": null,
+      "baseline_stimulus": "translator/v1/Credit4/unconstrained.stimulus.txt"
+    },
+    {
+      "instance": "Credit4",
+      "block": "bsg_ready_to_credit_flow_converter",
+      "parameters": {
+        "decimation_p": 1,
+        "credit_initial_p": 4,
+        "credit_max_val_p": 4
+      },
+      "mode": "unconstrained",
+      "stimulus_seed": 6010,
+      "verilator_seed": 2,
+      "x_initial": "unique",
+      "x_assign": "unique",
+      "rand_reset": 2,
+      "cycles": 10000,
+      "comparisons": 20000,
+      "reset_end_cycle": 2,
+      "zero_rtl_mismatched_cycles": 1,
+      "zero_lean_mismatched_cycles": 1,
+      "post_reset_mismatched_cycles": 0,
+      "post_reset_active_mismatched_cycles": 0,
+      "port_mismatches": {
+        "ready_and_o": 1,
+        "v_o": 1
+      },
+      "post_reset_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "post_reset_active_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "first_mismatch": [
+        {
+          "cycle": 0,
+          "inputs": {
+            "reset_i": 1,
+            "v_i": 1,
+            "credit_i": 0
+          },
+          "zero_rtl": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "zero_lean": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "unique_rtl": {
+            "ready_and_o": 1,
+            "v_o": 1
+          }
+        }
+      ],
+      "first_post_reset_mismatch": null,
+      "first_post_reset_active_mismatch": null,
+      "baseline_stimulus": "translator/v1/Credit4/unconstrained.stimulus.txt"
+    },
+    {
+      "instance": "Credit4",
+      "block": "bsg_ready_to_credit_flow_converter",
+      "parameters": {
+        "decimation_p": 1,
+        "credit_initial_p": 4,
+        "credit_max_val_p": 4
+      },
+      "mode": "unconstrained",
+      "stimulus_seed": 6010,
+      "verilator_seed": 3,
+      "x_initial": "unique",
+      "x_assign": "unique",
+      "rand_reset": 2,
+      "cycles": 10000,
+      "comparisons": 20000,
+      "reset_end_cycle": 2,
+      "zero_rtl_mismatched_cycles": 1,
+      "zero_lean_mismatched_cycles": 1,
+      "post_reset_mismatched_cycles": 0,
+      "post_reset_active_mismatched_cycles": 0,
+      "port_mismatches": {
+        "ready_and_o": 1,
+        "v_o": 1
+      },
+      "post_reset_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "post_reset_active_port_mismatches": {
+        "ready_and_o": 0,
+        "v_o": 0
+      },
+      "first_mismatch": [
+        {
+          "cycle": 0,
+          "inputs": {
+            "reset_i": 1,
+            "v_i": 1,
+            "credit_i": 0
+          },
+          "zero_rtl": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "zero_lean": {
+            "ready_and_o": 0,
+            "v_o": 0
+          },
+          "unique_rtl": {
+            "ready_and_o": 1,
+            "v_o": 1
+          }
+        }
+      ],
+      "first_post_reset_mismatch": null,
+      "first_post_reset_active_mismatch": null,
+      "baseline_stimulus": "translator/v1/Credit4/unconstrained.stimulus.txt"
+    }
+  ]
+}

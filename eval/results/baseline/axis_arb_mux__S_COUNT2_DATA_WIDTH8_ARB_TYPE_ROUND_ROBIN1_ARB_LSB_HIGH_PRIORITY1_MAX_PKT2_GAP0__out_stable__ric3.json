@@ -1,0 +1,58 @@
+{
+  "job_id": "axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3",
+  "config": {
+    "block": "axis_arb_mux",
+    "params": {
+      "S_COUNT": 2,
+      "DATA_WIDTH": 8,
+      "ARB_TYPE_ROUND_ROBIN": 1,
+      "ARB_LSB_HIGH_PRIORITY": 1,
+      "MAX_PKT": 2,
+      "GAP": 0
+    },
+    "contract_bounds": {
+      "cap": 4,
+      "wait_bound": 3
+    },
+    "property": "out_stable",
+    "engine": "ric3",
+    "smt_solver": null,
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "PASS",
+  "time_sec": 0.692,
+  "memory_kb": 26564,
+  "depth_reached": null,
+  "strengthening_invariants_needed": false,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": "PASS (rc=0)",
+  "sby_returncode": 0,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "UC Berkeley, ABC 1.01 (compiled Dec 17 2026 06:32:36)"
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121500
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "basejump_stl": "c398e4394d52d8988ea1affd458c552452e78129",
+    "itch-fpga": "b38c51633eb610492da9109d61fb1a969851baff",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T17:31:19.962553+00:00",
+  "log_tail": "SBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] aig: Warning: Treating undriven bit axis_arb_mux_prop.\\s_axis_tvalid [0] like $anyseq.\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] aig: Warning: Treating undriven bit axis_arb_mux_prop.\\s_axis_tvalid [1] like $anyseq.\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] aig: Warning: Treating undriven bit axis_arb_mux_prop.\\s_axis_tlast [0] like $anyseq.\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] aig: Warning: Treating undriven bit axis_arb_mux_prop.\\s_axis_tlast [1] like $anyseq.\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] aig: Warning: Treating undriven bit axis_arb_mux_prop.\\m_axis_tready like $anyseq.\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] aig: Warning: Treating a total of 22 undriven bits in axis_arb_mux_prop like $anyseq.\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] aig: finished (returncode=0)\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] engine_0: starting process \"cd /mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work; rIC3 --witness model/design_aiger.aig\"\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] engine_0: finished (returncode=20)\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] engine_0: Status returned by engine: PASS\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] summary: engine_0 (aiger rIC3) returned PASS\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] summary: engine_0 did not produce any traces\nSBY 12:31:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT2_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__out_stable__ric3/work] DONE (PASS, rc=0)"
+}

@@ -1,0 +1,57 @@
+{
+  "job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3",
+  "config": {
+    "block": "axis_pipeline_register",
+    "params": {
+      "DATA_WIDTH": 8,
+      "REG_TYPE": 2,
+      "LENGTH": 4
+    },
+    "contract_bounds": {
+      "cap": 8,
+      "lat": 7,
+      "acc": 4
+    },
+    "property": "safety",
+    "engine": "ric3",
+    "smt_solver": null,
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "TIMEOUT",
+  "time_sec": 60.666,
+  "memory_kb": null,
+  "depth_reached": null,
+  "strengthening_invariants_needed": null,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": null,
+  "sby_returncode": -15,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "======== ABC command line \"version\""
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121492
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T01:20:47.670420+00:00",
+  "log_tail": "SBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\s_axis_tdata [0] like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\s_axis_tdata [1] like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\s_axis_tdata [2] like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\s_axis_tdata [3] like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\s_axis_tdata [4] like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\s_axis_tdata [5] like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\s_axis_tdata [6] like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\s_axis_tdata [7] like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\s_axis_tvalid like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating undriven bit axis_pipeline_register_prop.\\m_axis_tready like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: Warning: Treating a total of 11 undriven bits in axis_pipeline_register_prop like $anyseq.\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] aig: finished (returncode=0)\nSBY 20:19:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] engine_0: starting process \"cd /mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work; rIC3 --witness model/design_aiger.aig\"\nSBY ---- Keyboard interrupt or external termination signal ----\nSBY 20:20:46 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3/work] engine_0: terminating process",
+  "superseded": true,
+  "superseded_by": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__ric3.json",
+  "superseded_reason": "T-011 pre-fix TIMEOUT (memory_kb=null, yosys_abc truncated); refreshed in T-017"
+}

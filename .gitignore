@@ -36,3 +36,10 @@ research/private/
 # Translator run logs
 translator/**/*.log
 eval/results/translator/**/*.log
+
+# Paper draft (local only)
+paper/
+
+# Raw agent stdout captures (may hold local paths)
+orchestration/reports/*.last.txt
+orchestration/reports/*.stdout.txt

@@ -1,0 +1,54 @@
+{
+  "job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr",
+  "config": {
+    "block": "axis_pipeline_register",
+    "params": {
+      "DATA_WIDTH": 8,
+      "REG_TYPE": 2,
+      "LENGTH": 4
+    },
+    "contract_bounds": {
+      "cap": 8,
+      "lat": 7,
+      "acc": 4
+    },
+    "property": "accept",
+    "engine": "abc_pdr",
+    "smt_solver": null,
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "PASS",
+  "time_sec": 0.785,
+  "memory_kb": 40244,
+  "depth_reached": 13,
+  "strengthening_invariants_needed": false,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": "PASS (rc=0)",
+  "sby_returncode": 0,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "======== ABC command line \"version\""
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121492
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T01:20:59.424415+00:00",
+  "log_tail": "SBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: Push clause =     0.00 sec (  7.38 %)\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: Ternary sim =     0.00 sec (  2.81 %)\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: Containment =     0.00 sec (  0.09 %)\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: CNF compute =     0.00 sec (  1.34 %)\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: Refinement  =     0.00 sec (  0.00 %)\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: TOTAL       =     0.04 sec (100.00 %)\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: Property proved.  Time =     0.04 sec\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: Counter-example is not available.\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: finished (returncode=0)\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] engine_0: Status returned by engine: PASS\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] summary: engine_0 (abc pdr) returned PASS\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] summary: engine_0 did not produce any traces\nSBY 20:20:59 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__accept__abc_pdr/work] DONE (PASS, rc=0)"
+}

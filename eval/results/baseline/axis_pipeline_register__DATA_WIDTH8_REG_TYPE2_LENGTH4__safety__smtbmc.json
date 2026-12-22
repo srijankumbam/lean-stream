@@ -1,0 +1,56 @@
+{
+  "job_id": "axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc",
+  "config": {
+    "block": "axis_pipeline_register",
+    "params": {
+      "DATA_WIDTH": 8,
+      "REG_TYPE": 2,
+      "LENGTH": 4
+    },
+    "contract_bounds": {
+      "cap": 8,
+      "lat": 7,
+      "acc": 4
+    },
+    "property": "safety",
+    "engine": "smtbmc",
+    "smt_solver": "bitwuzla",
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "TIMEOUT",
+  "time_sec": 60.033,
+  "memory_kb": 30336,
+  "depth_reached": 19,
+  "strengthening_invariants_needed": null,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": null,
+  "sby_returncode": 124,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "UC Berkeley, ABC 1.01 (compiled Dec 17 2026 06:32:36)"
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121500
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "basejump_stl": "c398e4394d52d8988ea1affd458c552452e78129",
+    "itch-fpga": "b38c51633eb610492da9109d61fb1a969851baff",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T17:26:16.904717+00:00",
+  "log_tail": "SBY 12:25:17 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:00  Checking assertions in step 13..\nSBY 12:25:18 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:00  Checking assumptions in step 14..\nSBY 12:25:18 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:00  Checking assertions in step 14..\nSBY 12:25:18 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:01  Checking assumptions in step 15..\nSBY 12:25:18 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:01  Checking assertions in step 15..\nSBY 12:25:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:02  Checking assumptions in step 16..\nSBY 12:25:19 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:02  Checking assertions in step 16..\nSBY 12:25:21 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:04  Checking assumptions in step 17..\nSBY 12:25:21 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:04  Checking assertions in step 17..\nSBY 12:25:27 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:09  Checking assumptions in step 18..\nSBY 12:25:27 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:09  Checking assertions in step 18..\nSBY 12:25:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:30  Checking assumptions in step 19..\nSBY 12:25:47 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: ##   0:00:30  Checking assertions in step 19..\nSBY ---- Keyboard interrupt or external termination signal ----\nSBY 12:26:16 [/mnt/c/dev/lean-stream/baseline/runs/axis_pipeline_register__DATA_WIDTH8_REG_TYPE2_LENGTH4__safety__smtbmc/work] engine_0.basecase: terminating process"
+}

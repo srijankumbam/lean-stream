@@ -1,0 +1,58 @@
+{
+  "job_id": "axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc",
+  "config": {
+    "block": "axis_arb_mux",
+    "params": {
+      "S_COUNT": 4,
+      "DATA_WIDTH": 8,
+      "ARB_TYPE_ROUND_ROBIN": 1,
+      "ARB_LSB_HIGH_PRIORITY": 1,
+      "MAX_PKT": 2,
+      "GAP": 0
+    },
+    "contract_bounds": {
+      "cap": 6,
+      "wait_bound": 7
+    },
+    "property": "safety",
+    "engine": "smtbmc",
+    "smt_solver": "bitwuzla",
+    "sby_depth": 20,
+    "timeout_sec": 60
+  },
+  "status": "TIMEOUT",
+  "time_sec": 60.037,
+  "memory_kb": 106780,
+  "depth_reached": 10,
+  "strengthening_invariants_needed": null,
+  "strengthening_invariants_used": false,
+  "sby_status_raw": null,
+  "sby_returncode": 124,
+  "tool_versions": {
+    "sby": "SBY v0.71-7-gb21f778",
+    "yosys": "Yosys 0.72+25 (git sha1 6655329b6, Release, Clang /usr/bin/clang++ 21.1.8)",
+    "rIC3": "rIC3 1.5.2",
+    "bitwuzla": "0.9.1",
+    "boolector": "3.2.4",
+    "z3": "Z3 version 4.15.5 - 64 bit",
+    "yosys_abc": "UC Berkeley, ABC 1.01 (compiled Dec 17 2026 06:32:36)"
+  },
+  "machine": {
+    "os": "Linux",
+    "kernel": "6.18.33.2-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "hostname": "redacted",
+    "cpu_model": "Intel(R) Core(TM) Ultra X7 358H",
+    "cpu_count": 16,
+    "mem_total_kb": 16121500
+  },
+  "pinned_commits": {
+    "wb2axip": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+    "verilog-axis": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+    "basejump_stl": "c398e4394d52d8988ea1affd458c552452e78129",
+    "itch-fpga": "b38c51633eb610492da9109d61fb1a969851baff",
+    "lean-stream": "30117f455423f0691014e95c922ac91bef1ba872"
+  },
+  "timestamp_utc": "2026-12-18T17:35:29.537878+00:00",
+  "log_tail": "SBY 12:34:32 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.basecase: ##   0:00:02  Checking assertions in step 7..\nSBY 12:34:33 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.induction: ##   0:00:03  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v\nSBY 12:34:33 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.induction: ##   0:00:03  Writing trace to constraints file: engine_0/trace_induct.smtc\nSBY 12:34:33 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.induction: ##   0:00:03  Writing trace to Yosys witness file: engine_0/trace_induct.yw\nSBY 12:34:33 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.induction: ##   0:00:03  Status: failed\nSBY 12:34:33 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.induction: finished (returncode=1)\nSBY 12:34:33 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.induction: Status returned by engine for induction: FAIL\nSBY 12:34:37 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.basecase: ##   0:00:07  Checking assumptions in step 8..\nSBY 12:34:37 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.basecase: ##   0:00:07  Checking assertions in step 8..\nSBY 12:34:45 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.basecase: ##   0:00:15  Checking assumptions in step 9..\nSBY 12:34:45 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.basecase: ##   0:00:15  Checking assertions in step 9..\nSBY 12:35:07 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.basecase: ##   0:00:37  Checking assumptions in step 10..\nSBY 12:35:07 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.basecase: ##   0:00:37  Checking assertions in step 10..\nSBY ---- Keyboard interrupt or external termination signal ----\nSBY 12:35:29 [/mnt/c/dev/lean-stream/baseline/runs/axis_arb_mux__S_COUNT4_DATA_WIDTH8_ARB_TYPE_ROUND_ROBIN1_ARB_LSB_HIGH_PRIORITY1_MAX_PKT2_GAP0__safety__smtbmc/work] engine_0.basecase: terminating process"
+}
